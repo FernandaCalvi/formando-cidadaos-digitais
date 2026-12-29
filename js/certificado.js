@@ -18,7 +18,7 @@
         if (!u) {
             const c = el("div", "cert-aviso");
             c.append(el("h1", "", "Meu certificado"),
-                el("p", "", "Entre na sua conta (botão Login no menu) para ver seu progresso e o certificado."));
+                el("p", "", "Entre na conta demonstrativa para ver suas conclusões. Se estudou como visitante, selecione suas trilhas ao criar uma conta. O certificado exige pelo menos 70% em cada trilha principal."));
             area.append(c);
             return;
         }
@@ -27,7 +27,7 @@
         if (!Auth.allDone()) {
             const c = el("div", "cert-aviso");
             c.append(el("h1", "", "Meu certificado"),
-                el("p", "", "Conclua as três trilhas (com 70% ou mais de acertos no questionário) para liberar seu certificado."));
+                el("p", "", "Conclua as três trilhas principais abaixo, com pelo menos 70% em cada questionário. As trilhas complementares são opcionais."));
             const lista = el("ul");
             Auth.trilhas.forEach(function (t) {
                 const li = el("li");

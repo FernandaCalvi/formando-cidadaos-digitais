@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <title>Conexões de vídeo e USB na parte de trás do gabinete</title>
+  <rect width="600" height="400" rx="18" fill="#f0f6ff"/>
+  <g fill="#fff" stroke="#243e60" stroke-width="4">
+    <rect x="350" y="58" width="226" height="322" rx="14" fill="#d8e7f7"/>
+    <rect x="371" y="76" width="184" height="284" rx="8"/>
+    <rect x="26" y="21" width="162" height="93" rx="8" fill="#b9deff"/>
+    <path d="M95 114v17H72v6h70v-6h-23v-17" fill="#243e60"/>
+    <rect x="20" y="188" width="190" height="67" rx="7"/>
+    <path d="M38 205h155M38 221h155M68 238h94" stroke-dasharray="10 5" stroke-width="8"/>
+    <rect x="30" y="315" width="100" height="60" rx="30"/>
+    <path d="M94 317v56m0-28h35"/>
+    <path d="M433 98h88v21l-11 10h-66l-11-10z" fill="#263950"/>
+    <path d="M445 112h64" stroke="#ffc659"/>
+    <path d="M434 207h86v29h-86zM434 303h86v29h-86z" fill="#263950"/>
+    <path d="M444 217h66m-66 96h66" stroke="#a1eddb" stroke-width="7"/>
+  </g>
+  <g fill="none" stroke-width="7" stroke-linejoin="round">
+    <path d="M190 66h38q18 0 18 18v13q0 16 18 16h143" stroke="#1555aa"/>
+    <path d="M212 221h195" stroke="#007565"/>
+    <path d="M132 345h85q19 0 19-14 0-14 18-14h153" stroke="#854491"/>
+  </g>
+  <path d="M393 101l24 12-24 12z" fill="#1555aa"/>
+  <path d="M393 209l24 12-24 12z" fill="#007565"/>
+  <path d="M393 305l24 12-24 12z" fill="#854491"/>
+  <g font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#16355b" text-anchor="middle">
+    <text x="461" y="38">Gabinete</text>
+    <text x="110" y="166">1. Monitor</text>
+    <text x="115" y="285">2. Teclado</text>
+    <text x="219" y="379">3. Mouse</text>
+    <text x="474" y="161" fill="#1555aa">1. HDMI</text>
+    <text x="474" y="266" fill="#007565">2. USB</text>
+    <text x="474" y="354" fill="#854491">3. USB</text>
+  </g>
+</svg>

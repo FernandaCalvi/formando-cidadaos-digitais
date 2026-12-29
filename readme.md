@@ -152,14 +152,16 @@ As trilhas complementares ampliam as possibilidades de aprendizado, mas não sã
 ## 🎓 Cadastro, progresso e certificado
 
 - Botões **Login** e **Criar conta** no menu de todas as páginas.
-- O cadastro é opcional e demonstrativo.
+- O cadastro é opcional e demonstrativo. Repita a senha para confirmar o cadastro. O botão **Mostrar senha** permite conferir a digitação no cadastro e no login.
 - É possível acessar os conteúdos e realizar os questionários sem criar uma conta.
-- Cada trilha termina com um questionário. Com a sessão ativa e o armazenamento disponível, um aproveitamento de **70% ou mais** registra a conclusão.
+- Cada trilha termina com um questionário. Com armazenamento disponível, **70% ou mais** registra a conclusão. Nos questionários de cinco perguntas, são necessários quatro acertos.
+- Como visitante, você pode guardar conclusões no navegador. Ao criar uma conta no mesmo navegador e endereço, confira a data e o horário e marque apenas as trilhas que você concluiu. A transferência é opcional e não inclui respostas individuais.
+- Entrar em uma conta existente não transfere conclusões de visitante. Atividades que não foram salvas anteriormente não podem ser recuperadas.
 - Ao concluir as três trilhas principais, a página `certificado.html` mostra o certificado com o nome informado no cadastro e permite imprimir ou salvar em PDF.
 - Ao concluir a terceira trilha principal, o quiz mostra o botão **Ver meu certificado**.
 - As respostas dos questionários ficam salvas para cada aluno logado e voltam ao abrir a trilha novamente.
 - O botão **Limpar e responder de novo** apaga as respostas daquele questionário para refazê-lo. A trilha concluída continua registrada.
-- A conclusão das trilhas complementares também fica registrada no progresso.
+- O menu da conta mostra contadores separados para as trilhas principais e as complementares. As complementares são opcionais.
 - O certificado exige a conclusão das três trilhas principais, cada uma com um questionário de cinco questões.
 - O certificado é **demonstrativo, sem valor oficial**.
 
@@ -334,6 +336,7 @@ formando-cidadaos-digitais/
 │
 └── img/
     ├── pessoas-aprendendo-computador.webp
+    ├── conexoes.svg
     ├── partes-do-computador.svg
     ├── mouse.svg
     ├── golpe-mensagem.svg
@@ -484,6 +487,7 @@ Em computadores compartilhados, prefira estudar sem cadastro e use **Sair** ao t
 - A sessão ativa utiliza `sessionStorage` na aba do navegador.
 - Sessões antigas em `localStorage` são ignoradas.
 - Sair não apaga o cadastro, as respostas e o progresso, que permanecem no navegador de origem.
+- Em um navegador compartilhado, outras pessoas podem ver as conclusões de visitante que ainda não foram transferidas.
 - Não há sincronização entre dispositivos.
 - O ambiente educativo não possui servidor de autenticação nem banco de dados centralizado.
 

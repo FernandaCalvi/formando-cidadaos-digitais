@@ -2,6 +2,8 @@
 const Auth = (() => {
     const USERS = 'cdd_users';
     const SESSION = 'cdd_session';
+    // Chave reservada que não pode ser um endereço de conta.
+    const VISITANTE = '@visitante';
     const PROG = 'cdd_progress';
     const RESP = 'cdd_answers';
     const TRILHAS = ['informatica', 'internet', 'seguranca'];
@@ -65,14 +67,40 @@ const Auth = (() => {
         trilhas: TRILHAS,
         extras: EXTRAS,
 
-        async register(nome, email, senha) {
+        nomes: {
+            informatica: 'Informática básica', internet: 'Navegação na internet',
+            seguranca: 'Segurança digital', governo: 'Governo', celular: 'Celular', compras: 'Compras'
+        },
+
+        visitante() {
+            const registros = get(PROG, {})?.[VISITANTE] || {};
+            return Object.fromEntries([...TRILHAS, ...EXTRAS]
+                .filter(t => typeof registros[t] === 'string' && Number.isFinite(Date.parse(registros[t])))
+                .map(t => [t, registros[t]]));
+        },
+
+        async register(nome, email, senha, escolhas = {}) {
             email = email.trim().toLowerCase();
             const digest = await hash(senha);
             const users = get(USERS, {});
             if (!users) throw new Error(falha);
             if (users[email]) throw new Error('Este e-mail já está cadastrado.');
+            const escolhidas = Object.keys(escolhas);
+            const todos = escolhidas.length ? get(PROG, {}) : null;
+            if (escolhidas.some(t => ![...TRILHAS, ...EXTRAS].includes(t) ||
+                !escolhas[t] || todos?.[VISITANTE]?.[t] !== escolhas[t])) {
+                throw new Error('O progresso de visitante mudou. Reabra o cadastro e confira as trilhas.');
+            }
             users[email] = { nome: nome.trim(), senha: digest };
             if (!set(USERS, users)) throw new Error(falha);
+            if (escolhidas.length) {
+                // Uma única gravação transfere as datas confirmadas e retira apenas essas do visitante.
+                todos[email] = { ...todos[email], ...escolhas };
+                for (const t of escolhidas) delete todos[VISITANTE][t];
+                if (!set(PROG, todos)) {
+                    avisar('Conta criada. O progresso ficou como visitante porque a gravação falhou.');
+                }
+            }
             try {
                 entrar(email, nome.trim());
             } catch {
@@ -105,10 +133,10 @@ const Auth = (() => {
 
         completeTrack(trilha) {
             const u = this.user();
-            if (!u) return;
+            const chave = u ? u.email : VISITANTE;
             const todos = get(PROG, {});
             if (!todos) return false;
-            todos[u.email] = { ...(todos[u.email] || {}), [trilha]: (todos[u.email] || {})[trilha] || new Date().toISOString() };
+            todos[chave] = { ...(todos[chave] || {}), [trilha]: (todos[chave] || {})[trilha] || new Date().toISOString() };
             return set(PROG, todos);
         },
 
@@ -128,24 +156,23 @@ const Auth = (() => {
                 msg.textContent = 'Para concluir a trilha, acerte pelo menos 70% das questões. Revise a aula e tente de novo!';
                 return caixa;
             }
-            if (!this.user()) {
-                msg.textContent = 'Você atingiu a nota para concluir a trilha! Entre ou crie uma conta (menu superior) para registrar seu progresso e ganhar o certificado.';
-                return caixa;
-            }
-
             if (!this.completeTrack(trilha)) {
                 msg.textContent = 'Você atingiu a nota, mas não foi possível salvar o progresso.';
                 return caixa;
             }
             document.dispatchEvent(new Event('auth:change'));
 
+            if (!this.user()) {
+                msg.textContent = 'Trilha concluída como visitante neste navegador. Ao criar uma conta, marque esta trilha para guardar a conclusão. Só as três principais são exigidas para o certificado demonstrativo.';
+                return caixa;
+            }
             if (EXTRAS.includes(trilha)) {
                 msg.textContent = '✔ Trilha extra concluída e salva! Ela não é necessária para o certificado.';
                 return caixa;
             }
 
             if (this.allDone()) {
-                msg.textContent = '🎉 Você concluiu as três trilhas! Seu certificado (demonstrativo, sem valor oficial) já está pronto.';
+                msg.textContent = '🎉 Você concluiu as três trilhas principais! Seu certificado (demonstrativo, sem valor oficial) já está pronto.';
                 const link = document.createElement('a');
                 link.href = 'certificado.html';
                 link.className = 'botao';
@@ -179,11 +206,25 @@ const Auth = (() => {
 
         /* Ao abrir o quiz, devolve as respostas salvas e mostra a correção */
         restaurarQuiz(trilha, form, resultado) {
+            const instrucao = document.createElement('p');
+            const total = form.querySelectorAll('fieldset').length;
+            const tipo = TRILHAS.includes(trilha) ? 'Principal para o certificado' : 'Complementar e opcional';
+            instrucao.textContent = tipo + '. Para concluir, acerte pelo menos ' +
+                Math.ceil(total * 0.7) + ' de ' + total + ' perguntas (mínimo de 70%).';
+            form.before(instrucao);
             const aplicar = () => {
                 const u = this.user();
-                if (!u) return;
+                if (!u) {
+                    if (this.visitante()[trilha]) {
+                        resultado.textContent = 'Trilha já concluída como visitante neste navegador. Ao criar uma conta, selecione a trilha se a conclusão for sua.';
+                    }
+                    return;
+                }
                 const r = (get(RESP, {})?.[u.email] || {})[trilha];
-                if (!r) return;
+                if (!r) {
+                    if (this.progress()[trilha]) resultado.textContent = 'Trilha já concluída e registrada na conta.';
+                    return;
+                }
                 Object.entries(r).forEach(([nome, valor]) => {
                     if (!/^pergunta\d+$/.test(nome) || !/^[abc]$/.test(valor)) return;
                     const i = form.querySelector('input[name="' + nome + '"][value="' + valor + '"]');
@@ -194,7 +235,18 @@ const Auth = (() => {
                 delete resultado.scrollIntoView;
             };
             aplicar();
-            document.addEventListener('auth:entrou', aplicar);
+            document.addEventListener('auth:entrou', () => {
+                // Não deixar respostas de visitante visíveis na sessão de outra pessoa.
+                form.reset();
+                form.querySelectorAll('fieldset').forEach(grupo => {
+                    grupo.classList.remove('quiz-correta', 'quiz-errada');
+                    grupo.querySelector('.quiz-feedback')?.remove();
+                });
+                form.querySelectorAll('label').forEach(l => l.classList.remove('opcao-correta', 'opcao-errada'));
+                resultado.replaceChildren();
+                resultado.className = 'quiz-resultado';
+                aplicar();
+            });
             document.addEventListener('auth:saiu', () => location.reload());
         },
 

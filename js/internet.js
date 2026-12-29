@@ -188,7 +188,7 @@ if (formularioPesquisa) {
             resultado.className = "quiz-resultado quiz-resultado-aviso";
             resultado.textContent =
                 "Responda todas as perguntas antes de conferir. " +
-                "Faltou responder a questão " +
+                (naoRespondidas.length === 1 ? "Faltou responder à questão " : "Faltou responder às questões ") +
                 formatarLista(naoRespondidas) +
                 ".";
             return;

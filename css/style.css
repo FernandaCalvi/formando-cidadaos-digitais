@@ -584,3 +584,22 @@ body.tema-escuro .apresentacao-imagem::before {
 
 .avaliacao .av-texto, .avaliacao .av-botao { text-align: center; }
 .avaliacao .av-texto { max-width: 560px; margin: 0 auto 1rem; }
+
+/* A legenda flutuante fica dentro da borda sem perder a associação ao grupo. */
+.quiz form fieldset { min-inline-size: 0; margin-inline: 0; overflow-wrap: anywhere; }
+.quiz form fieldset legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: .8rem;
+    white-space: normal;
+}
+.quiz form legend + label { clear: both; }
+.quiz form .quiz-feedback { clear: both; overflow-wrap: anywhere; }
+.icone-navegador { vertical-align: middle; margin: .4rem .4rem .4rem 0; max-width: 100%; height: auto; }
+@media (max-width: 540px) {
+    main .quiz { padding: 1rem .75rem; overflow-wrap: anywhere; }
+    .quiz form fieldset { padding: .85rem; }
+    .quiz button, .quiz .botao { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+    .quiz #quiz-limpar { margin: .75rem 0 0; }
+}

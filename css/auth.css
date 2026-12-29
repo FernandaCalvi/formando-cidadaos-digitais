@@ -108,3 +108,12 @@
 .auth-modal input { color: var(--texto); background: var(--fundo); }
 body.tema-escuro #auth-erro { color: #ffaba5; }
 body.tema-escuro .selo-concluida { color: #a5efb2; }
+
+.auth-modal { max-height: 90vh; overflow: auto; overflow-wrap: anywhere; }
+.auth-modal input[aria-invalid="true"] { border-color: currentColor; outline: 2px dashed currentColor; }
+#auth-visitante { min-width: 0; margin-top: 1rem; padding: .8rem; border: 1px solid var(--borda); }
+#auth-visitante legend { font-weight: bold; max-width: 100%; }
+#auth-visitante input { width: 1.25em; height: 1.25em; vertical-align: middle; margin: 0 .5em 0 0; }
+.auth-usuario-info { background: #fff; color: #254263; }
+.auth-usuario-btn { max-width: 100%; overflow-wrap: anywhere; }
+.auth-area, .auth-usuario { min-width: 0; max-width: 100%; }

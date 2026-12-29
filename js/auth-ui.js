@@ -6,6 +6,53 @@ const areaAuth = document.getElementById('auth-area');
 const campoNome = document.getElementById('f-nome');
 const lblNome = document.getElementById('lbl-nome');
 const erro = document.getElementById('auth-erro');
+const campoSenha = document.getElementById('f-senha');
+const confirmar = document.createElement('input');
+confirmar.id = 'f-confirmar';
+confirmar.type = 'password';
+confirmar.autocomplete = 'new-password';
+const rotulo = document.createElement('label');
+rotulo.htmlFor = confirmar.id;
+rotulo.textContent = 'Confirme a senha';
+const mostrar = criarBotao('Mostrar senha', 'auth-link', () => {
+    const visivel = campoSenha.type === 'password';
+    campoSenha.type = confirmar.type = visivel ? 'text' : 'password';
+    mostrar.textContent = visivel ? 'Ocultar senha' : 'Mostrar senha';
+});
+mostrar.id = 'mostrar-senha';
+const visitante = document.createElement('fieldset');
+visitante.id = 'auth-visitante';
+campoSenha.after(rotulo, confirmar, mostrar, visitante);
+
+function oferecerProgresso(login) {
+    visitante.replaceChildren();
+    visitante.hidden = true;
+    if (login) return;
+    const titulo = document.createElement('legend');
+    titulo.textContent = 'Concluiu trilhas como visitante neste navegador?';
+    visitante.append(titulo, 'Marque somente as suas para transferir a conclusão para a nova conta. As demais ficam como visitante.');
+    for (const [trilha, data] of Object.entries(Auth.visitante())) {
+        const item = document.createElement('label');
+        const caixa = document.createElement('input');
+        caixa.type = 'checkbox';
+        caixa.value = trilha;
+        caixa.dataset.data = data;
+        item.append(caixa, Auth.nomes[trilha] + ' — ' + new Date(data).toLocaleString('pt-BR'));
+        visitante.append(item);
+        visitante.hidden = false;
+    }
+}
+
+function limparSenhas() {
+    campoSenha.type = confirmar.type = 'password';
+    campoSenha.value = confirmar.value = '';
+    mostrar.textContent = 'Mostrar senha';
+}
+modal.addEventListener('close', limparSenhas);
+// Ao voltar pelo histórico, não exibir o estado de uma sessão anterior.
+window.addEventListener('pageshow', evento => {
+    if (evento.persisted) location.reload();
+});
 let modo = 'login';
 const aviso = document.createElement('p');
 aviso.className = 'auth-aviso';
@@ -20,7 +67,13 @@ function abrir(m) {
     document.getElementById('auth-trocar').textContent =
         login ? 'Ainda não tem conta? Criar conta' : 'Já tenho conta? Entrar';
     campoNome.hidden = lblNome.hidden = login;
-    document.getElementById('f-senha').autocomplete = login ? 'current-password' : 'new-password';
+    limparSenhas();
+    confirmar.hidden = rotulo.hidden = confirmar.disabled = login;
+    confirmar.required = !login;
+    mostrar.setAttribute('aria-controls', login ? campoSenha.id : campoSenha.id + ' ' + confirmar.id);
+    oferecerProgresso(login);
+    limparErro();
+    campoSenha.autocomplete = login ? 'current-password' : 'new-password';
     erro.textContent = '';
     modal.showModal();
 }
@@ -69,18 +122,18 @@ function renderHeader() {
     gatilho.setAttribute('aria-expanded', 'false');
     gatilho.setAttribute('aria-controls', 'auth-menu-usuario');
 
+    const prog = Auth.progress();
+    const info = document.createElement('p');
+    info.className = 'auth-usuario-info';
+    const contar = trilhas => trilhas.filter(t => prog[t]).length + ' de ' + trilhas.length;
+    info.textContent = 'Principais para o certificado: ' + contar(Auth.trilhas) +
+        '. Complementares: ' + contar(Auth.extras) + '.';
+    lista.append(info);
     if (Auth.allDone()) {
         const cert = document.createElement('a');
         cert.href = 'certificado.html';
         cert.textContent = 'Meu certificado';
         lista.append(cert);
-    } else {
-        const prog = Auth.progress();
-        const feitas = Auth.trilhas.filter(t => prog[t]).length;
-        const info = document.createElement('p');
-        info.className = 'auth-usuario-info';
-        info.textContent = 'Trilhas concluídas: ' + feitas + ' de ' + Auth.trilhas.length;
-        lista.append(info);
     }
 
     lista.append(
@@ -102,37 +155,66 @@ document.addEventListener('keydown', e => {
 /* Mostra "Trilha concluída" nos cards da página inicial */
 function marcarTrilhas() {
     const mapa = { 'informatica.html': 'informatica', 'internet.html': 'internet', 'seguranca.html': 'seguranca', 'governo.html': 'governo', 'celular.html': 'celular', 'compras.html': 'compras' };
-    const prog = Auth.user() ? Auth.progress() : {};
+    const prog = Auth.user() ? Auth.progress() : Auth.visitante();
     document.querySelectorAll('.card').forEach(card => {
         card.querySelector('.selo-concluida')?.remove();
         const href = card.querySelector('a.botao-card')?.getAttribute('href');
         if (prog[mapa[href]]) {
             const selo = document.createElement('p');
             selo.className = 'selo-concluida';
-            selo.textContent = '✔ Trilha concluída';
+            selo.textContent = Auth.user() ? '✔ Trilha concluída' : '✔ Concluída como visitante neste navegador';
             card.append(selo);
         }
     });
 }
 
+function limparErro() {
+    erro.textContent = '';
+    form.querySelectorAll('[aria-invalid]').forEach(c => {
+        c.removeAttribute('aria-invalid');
+        c.removeAttribute('aria-describedby');
+    });
+}
+function falha(campo, mensagem) {
+    erro.textContent = mensagem;
+    campo.setAttribute('aria-invalid', 'true');
+    campo.setAttribute('aria-describedby', erro.id);
+    campo.focus();
+}
+form.addEventListener('input', limparErro);
 form.addEventListener('submit', async e => {
     e.preventDefault();
+    const enviar = document.getElementById('auth-enviar');
+    if (enviar.disabled) return;
+    limparErro();
     const nome = campoNome.value.trim();
-    const email = document.getElementById('f-email').value.trim();
-    const senha = document.getElementById('f-senha').value;
+    const campoEmail = document.getElementById('f-email');
+    const email = campoEmail.value.trim();
+    const senha = campoSenha.value;
+    const cadastro = modo === 'cadastro';
+    if (cadastro && nome.length < 3) return falha(campoNome, 'Digite um nome fictício com pelo menos 3 caracteres.');
+    if (!campoEmail.validity.valid) return falha(campoEmail, 'Digite um e-mail válido.');
+    if (senha.length < 6) return falha(campoSenha, 'A senha precisa ter ao menos 6 caracteres.');
+    if (cadastro && senha !== confirmar.value) return falha(confirmar, 'As senhas não são iguais. Repita a primeira senha neste campo.');
 
-    if (modo === 'cadastro' && nome.length < 3) return void (erro.textContent = 'Digite seu nome completo.');
-    if (!email.includes('@')) return void (erro.textContent = 'Digite um e-mail válido.');
-    if (senha.length < 6) return void (erro.textContent = 'A senha precisa ter ao menos 6 caracteres.');
-
+    enviar.disabled = true;
     try {
-        modo === 'login' ? await Auth.login(email, senha) : await Auth.register(nome, email, senha);
+        if (cadastro) {
+            const escolhas = Object.fromEntries([...visitante.querySelectorAll('input:checked')]
+                .map(c => [c.value, c.dataset.data]));
+            await Auth.register(nome, email, senha, escolhas);
+        } else {
+            await Auth.login(email, senha);
+        }
         modal.close();
         form.reset();
         document.dispatchEvent(new Event('auth:change'));
         document.dispatchEvent(new Event('auth:entrou'));
     } catch (err) {
         erro.textContent = err.message;
+        erro.scrollIntoView({ block: 'nearest' });
+    } finally {
+        enviar.disabled = false;
     }
 });
 

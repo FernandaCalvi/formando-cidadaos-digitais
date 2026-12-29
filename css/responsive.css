@@ -4,6 +4,15 @@
    RESPONSIVIDADE
 ========================================= */
 
+/* Permitir que o menu cresça em altura com nomes e fontes ampliadas. */
+@media (min-width: 951px) {
+    .cabecalho .menu {
+        min-width: 0;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}
+
 /* NOTEBOOKS E TELAS INTERMEDIÁRIAS */
 
 @media (max-width: 1250px) {

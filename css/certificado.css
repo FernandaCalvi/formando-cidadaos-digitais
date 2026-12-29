@@ -16,3 +16,16 @@
 }
 
 .certificado .cert-selo { display: inline-block; margin-bottom: 1rem; padding: .3rem .9rem; border: 2px solid #c0392b; color: #c0392b; font-weight: 700; letter-spacing: .08em; border-radius: 4px; }
+
+.certificado-pagina .certificado { overflow-wrap: anywhere; }
+@media screen and (max-width: 540px) {
+  .certificado-pagina .certificado { padding: 1.25rem .7rem; border-width: 6px; }
+  .certificado .cert-nome, .certificado h2 { font-size: 1.45rem; }
+}
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  .certificado-pagina { padding: 0; }
+  .certificado-pagina .certificado { break-inside: avoid; padding: 12mm; max-width: none; }
+  .certificado-pagina .certificado p { color: #12306b; font-size: 13pt; line-height: 1.4; }
+  .certificado .cert-nome, .certificado h2 { font-size: 22pt; }
+}
