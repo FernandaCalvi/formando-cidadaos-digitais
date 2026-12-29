@@ -24,6 +24,23 @@ const visitante = document.createElement('fieldset');
 visitante.id = 'auth-visitante';
 campoSenha.after(rotulo, confirmar, mostrar, visitante);
 
+const nomesComplementares = {
+    governo: 'Serviços digitais do governo',
+    celular: 'Celular no dia a dia',
+    compras: 'Compras e dinheiro online'
+};
+
+function nomeTrilha(trilha) {
+    return nomesComplementares[trilha] || Auth.nomes[trilha];
+}
+
+function elemento(tag, texto, classe) {
+    const el = document.createElement(tag);
+    el.textContent = texto;
+    if (classe) el.className = classe;
+    return el;
+}
+
 function oferecerProgresso(login) {
     visitante.replaceChildren();
     visitante.hidden = true;
@@ -37,7 +54,11 @@ function oferecerProgresso(login) {
         caixa.type = 'checkbox';
         caixa.value = trilha;
         caixa.dataset.data = data;
-        item.append(caixa, Auth.nomes[trilha] + ' — ' + new Date(data).toLocaleString('pt-BR'));
+        const detalhes = document.createElement('span');
+        const horario = elemento('time', new Date(data).toLocaleString('pt-BR'));
+        horario.dateTime = data;
+        detalhes.append(elemento('strong', nomeTrilha(trilha)), horario);
+        item.append(caixa, detalhes);
         visitante.append(item);
         visitante.hidden = false;
     }
@@ -94,6 +115,30 @@ function fecharMenuUsuario() {
     if (gatilho) gatilho.setAttribute('aria-expanded', 'false');
 }
 
+function grupoProgresso(titulo, trilhas, progresso) {
+    const grupo = document.createElement('section');
+    const feitas = trilhas.filter(t => progresso[t]).length;
+    const cabecalho = document.createElement('h3');
+    cabecalho.append(titulo, elemento('span', feitas + ' de ' + trilhas.length));
+    const barra = document.createElement('progress');
+    barra.max = trilhas.length;
+    barra.value = feitas;
+    barra.setAttribute('aria-label', titulo);
+    const itens = document.createElement('ul');
+    for (const trilha of trilhas) {
+        const feita = Boolean(progresso[trilha]);
+        const linha = elemento('li', nomeTrilha(trilha));
+        const estado = elemento('span', feita ? 'Concluída' : 'Pendente', feita ? 'concluida' : 'pendente');
+        const icone = elemento('span', feita ? '✓' : '○');
+        icone.setAttribute('aria-hidden', 'true');
+        estado.prepend(icone);
+        linha.append(estado);
+        itens.append(linha);
+    }
+    grupo.append(cabecalho, barra, itens);
+    return grupo;
+}
+
 function renderHeader() {
     const u = Auth.user();
     areaAuth.replaceChildren();
@@ -113,32 +158,46 @@ function renderHeader() {
     lista.className = 'auth-usuario-lista';
     lista.id = 'auth-menu-usuario';
     lista.hidden = true;
+    lista.tabIndex = 0;
+    lista.setAttribute('role', 'region');
+    lista.setAttribute('aria-labelledby', 'titulo-progresso');
 
     const gatilho = criarBotao(u.nome.split(' ')[0] + ' ▾', 'auth-usuario-btn', () => {
         const vaiAbrir = lista.hidden;
         lista.hidden = !vaiAbrir;
+        if (vaiAbrir) lista.scrollTop = 0;
         gatilho.setAttribute('aria-expanded', String(vaiAbrir));
     });
     gatilho.setAttribute('aria-expanded', 'false');
     gatilho.setAttribute('aria-controls', 'auth-menu-usuario');
 
+    const titulo = elemento('h2', 'Meu progresso');
+    titulo.id = 'titulo-progresso';
     const prog = Auth.progress();
-    const info = document.createElement('p');
-    info.className = 'auth-usuario-info';
-    const contar = trilhas => trilhas.filter(t => prog[t]).length + ' de ' + trilhas.length;
-    info.textContent = 'Principais para o certificado: ' + contar(Auth.trilhas) +
-        '. Complementares: ' + contar(Auth.extras) + '.';
-    lista.append(info);
+    const obrigatorias = grupoProgresso('Trilhas obrigatórias', Auth.trilhas, prog);
+    const extras = grupoProgresso('Trilhas complementares', Auth.extras, prog);
+    extras.append(elemento('p', 'Estas trilhas são opcionais e não afetam o certificado.'));
+    const orientacao = document.createElement('div');
+    orientacao.className = 'auth-certificado';
     if (Auth.allDone()) {
-        const cert = document.createElement('a');
+        const cert = elemento('a', 'Ver meu certificado');
         cert.href = 'certificado.html';
-        cert.textContent = 'Meu certificado';
-        lista.append(cert);
+        orientacao.append(elemento('strong', 'Parabéns! Você concluiu as trilhas obrigatórias.'), cert);
+    } else {
+        orientacao.textContent = 'Para liberar o certificado demonstrativo, acerte pelo menos 70% em cada trilha obrigatória.';
     }
-
-    lista.append(
-        criarBotao('Sair', 'auth-usuario-sair', () => { if (!Auth.logout()) return; document.dispatchEvent(new Event('auth:change')); document.dispatchEvent(new Event('auth:saiu')); })
-    );
+    const sair = criarBotao('Sair da conta', 'auth-usuario-sair', () => {
+        if (!Auth.logout()) return;
+        document.dispatchEvent(new Event('auth:change'));
+        document.dispatchEvent(new Event('auth:saiu'));
+    });
+    lista.append(titulo, obrigatorias, orientacao, extras, sair);
+    lista.addEventListener('keydown', e => {
+        if (e.key !== 'Escape') return;
+        e.stopPropagation();
+        fecharMenuUsuario();
+        gatilho.focus();
+    });
 
     caixa.append(gatilho, lista);
     areaAuth.append(caixa);
