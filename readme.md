@@ -1,11 +1,29 @@
 
 # 💻 Formando Cidadãos Digitais
 
+**Ambiente Educativo para Inclusão Digital**
+
+Projeto acadêmico desenvolvido ao longo das disciplinas de Atividade Extensionista I, II e III, com foco na promoção da inclusão e da cidadania digital.
+
+## 👩‍💻 Autoras
+
+- **Fernanda Calvi**
+- **Geovanna Miller**
+
+**Instituição:** Centro Universitário Internacional — UNINTER  
+**Curso:** Bacharelado em Sistemas de Informação
+
+## 🌐 Acesse o ambiente educativo
+
+🔗 **[Acessar o site Formando Cidadãos Digitais](https://fernandacalvi.github.io/formando-cidadaos-digitais/)**
+
+O ambiente educativo é gratuito e está disponível publicamente por meio do GitHub Pages, sem necessidade de instalação.
+
+---
+
 ## 📖 Sobre o projeto
 
-O **Formando Cidadãos Digitais** é um site educativo desenvolvido como parte da disciplina **Atividade Extensionista III**.
-
-O projeto tem como objetivo contribuir para a inclusão digital, oferecendo conteúdos gratuitos, acessíveis e de fácil compreensão para pessoas que desejam aprender a utilizar computadores e navegar na internet com mais autonomia e segurança.
+O **Formando Cidadãos Digitais** é um ambiente educativo que tem como objetivo contribuir para a inclusão digital, oferecendo conteúdos gratuitos, acessíveis e de fácil compreensão para pessoas que desejam aprender a utilizar computadores e navegar na internet com mais autonomia e segurança.
 
 O material foi pensado especialmente para iniciantes, incluindo adultos e pessoas idosas que possuem pouca ou nenhuma experiência com tecnologia.
 
@@ -45,7 +63,7 @@ Não é necessário possuir conhecimentos prévios de informática.
 
 ## 📚 Trilhas de aprendizagem
 
-O site está organizado em três trilhas educativas.
+O site está organizado em seis trilhas educativas, sendo três trilhas principais e três trilhas complementares.
 
 ### 🖥️ Trilha 01 — Informática básica
 
@@ -109,27 +127,76 @@ Orienta sobre cuidados importantes para utilizar a internet de forma mais segura
 
 > **Atenção:** a atividade sobre senhas é apenas educativa. O usuário não deve informar senhas reais.
 
+### 🏛️ Trilha complementar — Serviços digitais do governo
+
+Apresenta orientações introdutórias sobre a utilização de serviços públicos digitais, incentivando a autonomia e o acesso seguro a esses recursos.
+
+**Página:** `governo.html`
+
+### 📱 Trilha complementar — Celular no dia a dia
+
+Apresenta orientações sobre a utilização do celular e de ferramentas digitais presentes no cotidiano.
+
+**Página:** `celular.html`
+
+### 🛒 Trilha complementar — Compras e dinheiro online
+
+Apresenta orientações sobre compras pela internet, pagamentos digitais e cuidados para evitar golpes e fraudes.
+
+**Página:** `compras.html`
+
+As trilhas complementares ampliam as possibilidades de aprendizado, mas não são obrigatórias para a emissão do certificado demonstrativo.
+
 ---
 
 ## 🎓 Cadastro, progresso e certificado
 
 - Botões **Login** e **Criar conta** no menu de todas as páginas.
-- Cada trilha termina com um questionário. Com a sessão ativa e o armazenamento disponível, **70% ou mais** registra a conclusão.
-- Ao concluir as três trilhas, a página `certificado.html` mostra o certificado com o nome do aluno e permite imprimir ou salvar em PDF.
-- Ao concluir a terceira trilha, o quiz mostra o botão **Ver meu certificado**.
+- O cadastro é opcional e demonstrativo.
+- É possível acessar os conteúdos e realizar os questionários sem criar uma conta.
+- Cada trilha termina com um questionário. Com a sessão ativa e o armazenamento disponível, um aproveitamento de **70% ou mais** registra a conclusão.
+- Ao concluir as três trilhas principais, a página `certificado.html` mostra o certificado com o nome informado no cadastro e permite imprimir ou salvar em PDF.
+- Ao concluir a terceira trilha principal, o quiz mostra o botão **Ver meu certificado**.
 - As respostas dos questionários ficam salvas para cada aluno logado e voltam ao abrir a trilha novamente.
-- O botão **Limpar e responder de novo** apaga as respostas daquele questionário para refazê-lo (a trilha concluída continua registrada).
-- As trilhas **Serviços digitais do governo**, **Celular no dia a dia** e **Compras e dinheiro online** são **extras**: fica registrada no progresso, mas não é necessária para o certificado (que continua exigindo as 3 trilhas principais, cada uma com quiz de 5 questões).
+- O botão **Limpar e responder de novo** apaga as respostas daquele questionário para refazê-lo. A trilha concluída continua registrada.
+- A conclusão das trilhas complementares também fica registrada no progresso.
+- O certificado exige a conclusão das três trilhas principais, cada uma com um questionário de cinco questões.
 - O certificado é **demonstrativo, sem valor oficial**.
 
 ---
 
-## 🧰 Conteúdo extra
+## 🧰 Recursos complementares
 
-- **Na prática** (`praticas.html`): WhatsApp, gov.br, Pix, e-mail, senhas, videochamada, notícias falsas e golpes comuns (conteúdo extra, que não conta para o certificado), com passo a passo animado (SVG), dicas de segurança e o exercício interativo "Golpe ou seguro?".
-- **Glossário** (`glossario.html`): termos explicados de forma simples, com campo de busca.
-- **Avaliação**: o botão "Avaliar o projeto" (página inicial, trilhas, Na prática e certificado) abre uma pesquisa anônima no Google Forms. As respostas e os gráficos ficam no próprio Google Forms, na aba Respostas.
-- **Vídeos curtos:** para incluir, coloque o arquivo `.mp4` em uma pasta `videos/` e use `<video controls src="videos/arquivo.mp4"></video>` na aula, com uma descrição em texto logo abaixo.
+### Na prática
+
+A página `praticas.html` apresenta situações relacionadas ao uso da tecnologia no cotidiano:
+
+- WhatsApp.
+- gov.br.
+- Pix.
+- E-mail.
+- Senhas.
+- Videochamadas.
+- Notícias falsas.
+- Golpes comuns.
+
+Os conteúdos incluem orientações passo a passo, ilustrações animadas em SVG, dicas de segurança e exercícios educativos.
+
+### Golpe ou Verdade
+
+Atividade interativa que apresenta situações do cotidiano digital para que o participante possa exercitar a identificação de possíveis golpes e situações seguras.
+
+### Glossário
+
+A página `glossario.html` apresenta termos relacionados à informática e à internet, explicados de forma simples e organizados com um recurso de busca.
+
+### Avaliação do projeto
+
+O botão **Avaliar o projeto**, disponível em diferentes páginas do ambiente educativo, direciona o participante a um formulário de avaliação no Google Forms.
+
+O instrumento foi elaborado para coletar percepções sobre a experiência de utilização da plataforma, a compreensão dos conteúdos, a facilidade de navegação e as possibilidades de melhoria.
+
+As respostas e os gráficos podem ser consultados pelas responsáveis pelo projeto na aba Respostas do formulário.
 
 ---
 
@@ -146,6 +213,7 @@ Entre os recursos disponíveis estão:
 - Navegação por menus.
 - Layout adaptável a diferentes tamanhos de tela.
 - Identificação de campos e botões para facilitar a utilização.
+- Ilustrações e exemplos relacionados ao cotidiano.
 
 Esses recursos buscam proporcionar uma experiência de aprendizado mais confortável e inclusiva.
 
@@ -173,6 +241,40 @@ Responsável pelas funcionalidades interativas, como:
 - Atividades educativas.
 - Correção dos questionários.
 - Interações com formulários.
+- Cadastro e autenticação demonstrativos.
+- Registro de progresso.
+- Geração do certificado demonstrativo.
+
+### Web Storage API
+
+Utilizada para o armazenamento local de informações demonstrativas, preferências, respostas dos questionários, progresso e controle de sessão.
+
+- `localStorage`: armazenamento de informações no navegador.
+- `sessionStorage`: controle da sessão ativa.
+
+### Web Crypto API
+
+Utilizada no processamento local das senhas demonstrativas por meio do algoritmo SHA-256.
+
+### SVG e WebP
+
+Formatos utilizados para imagens, ilustrações educativas e demonstrações visuais presentes no ambiente.
+
+### Google Forms
+
+Utilizado como instrumento de avaliação do projeto e coleta de feedbacks dos participantes.
+
+### Git
+
+Utilizado para o controle de versão do código-fonte do projeto.
+
+### GitHub
+
+Utilizado para hospedagem do repositório, gerenciamento do código-fonte e colaboração entre as autoras.
+
+### GitHub Pages
+
+Utilizado para publicação e disponibilização gratuita do ambiente educativo na internet.
 
 ### Ferramentas de desenvolvimento
 
@@ -199,7 +301,8 @@ formando-cidadaos-digitais/
 ├── compras.html
 ├── praticas.html
 ├── glossario.html
-├── README.md
+├── readme.md
+├── .gitignore
 │
 ├── css/
 │   ├── style.css
@@ -234,7 +337,18 @@ formando-cidadaos-digitais/
     ├── partes-do-computador.svg
     ├── mouse.svg
     ├── golpe-mensagem.svg
-    └── passos-*.svg (passo a passo animado)
+    ├── passos-app-seguro.svg
+    ├── passos-email.svg
+    ├── passos-golpes.svg
+    ├── passos-govbr.svg
+    ├── passos-governo-oficial.svg
+    ├── passos-loja-falsa.svg
+    ├── passos-meuinss.svg
+    ├── passos-noticias.svg
+    ├── passos-pix.svg
+    ├── passos-senhas.svg
+    ├── passos-videochamada.svg
+    └── passos-whatsapp.svg
 ```
 
 ### Organização dos arquivos
@@ -260,15 +374,29 @@ Contém os códigos JavaScript responsáveis pelas funcionalidades.
 
 **Pasta `img/`**
 
-Armazena as imagens utilizadas no projeto.
+Armazena as imagens e ilustrações educativas utilizadas no projeto.
+
+**Arquivo `readme.md`**
+
+Apresenta a documentação pública do projeto, seus objetivos, funcionalidades, tecnologias e orientações de utilização.
+
+**Arquivo `.gitignore`**
+
+Define padrões de arquivos e diretórios que devem ser ignorados pelo Git.
 
 ---
 
 ## 🚀 Como executar o projeto
 
-O site utiliza HTML, CSS e JavaScript e pode ser executado diretamente em um navegador, sem necessidade de instalar um servidor de aplicação.
+O site utiliza HTML, CSS e JavaScript e não depende de um servidor de aplicação ou banco de dados externo.
 
-### Opção 1 — Abrindo pelo navegador
+### Opção 1 — Acessando o site publicado
+
+A maneira mais simples de utilizar o ambiente educativo é acessar o link disponibilizado no início deste documento.
+
+Não é necessário baixar arquivos, instalar programas ou criar uma conta para acessar os conteúdos educativos.
+
+### Opção 2 — Abrindo pelo navegador
 
 1. Baixe ou copie a pasta do projeto.
 2. Abra a pasta `formando-cidadaos-digitais`.
@@ -276,7 +404,9 @@ O site utiliza HTML, CSS e JavaScript e pode ser executado diretamente em um nav
 4. Clique duas vezes no arquivo.
 5. O site será aberto no navegador.
 
-### Opção 2 — Utilizando o VS Code
+Algumas funcionalidades podem apresentar limitações quando os arquivos são abertos diretamente. Para testar todos os recursos, recomenda-se utilizar o Live Server ou o endereço publicado.
+
+### Opção 3 — Utilizando o VS Code
 
 1. Abra o Visual Studio Code.
 2. Selecione **Arquivo > Abrir Pasta**.
@@ -285,6 +415,22 @@ O site utiliza HTML, CSS e JavaScript e pode ser executado diretamente em um nav
 5. Abra o arquivo `index.html`.
 6. Clique com o botão direito e selecione **Open with Live Server**.
 7. O site será aberto no navegador.
+
+### Opção 4 — Clonando o repositório
+
+Com o Git instalado, execute:
+
+```bash
+git clone https://github.com/FernandaCalvi/formando-cidadaos-digitais.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd formando-cidadaos-digitais
+```
+
+Abra a pasta no Visual Studio Code e utilize o Live Server para executar o ambiente localmente.
 
 ---
 
@@ -299,10 +445,10 @@ O site utiliza HTML, CSS e JavaScript e pode ser executado diretamente em um nav
 | `sobre.html` | Informações sobre o projeto |
 | `contato.html` | Página de contato |
 | `certificado.html` | Progresso e certificado demonstrativo do aluno |
-| `governo.html` | Trilha extra: serviços digitais do governo (não conta para o certificado) |
-| `celular.html` | Trilha extra: celular no dia a dia |
-| `compras.html` | Trilha extra: compras e dinheiro online |
-| `praticas.html` | WhatsApp, gov.br, Pix, e-mail, senhas, videochamada, notícias falsas e golpes (passo a passo) |
+| `governo.html` | Trilha complementar: serviços digitais do governo |
+| `celular.html` | Trilha complementar: celular no dia a dia |
+| `compras.html` | Trilha complementar: compras e dinheiro online |
+| `praticas.html` | Atividades práticas e situações do cotidiano digital |
 | `glossario.html` | Glossário de termos, com busca |
 
 ---
@@ -317,17 +463,43 @@ Cada trilha possui um questionário interativo para que o participante possa rev
 
 A proposta valoriza o aprendizado gradual, respeitando o ritmo de cada pessoa e incentivando a prática contínua.
 
+A avaliação do ambiente educativo busca identificar dificuldades, percepções de aprendizado e oportunidades de melhoria, contribuindo para a evolução da solução.
+
 ---
 
 ## 🔐 Privacidade e segurança
 
 O site apresenta orientações sobre proteção de dados pessoais, reconhecimento de golpes e utilização responsável da internet.
 
+### Cadastro demonstrativo
+
+O cadastro é opcional e destinado exclusivamente à demonstração das funcionalidades do ambiente educativo.
+
+Utilize somente dados fictícios e uma senha exclusiva para a demonstração. Não utilize senhas de contas pessoais ou de outros serviços.
+
+Em computadores compartilhados, prefira estudar sem cadastro e use **Sair** ao terminar.
+
+### Armazenamento de informações
+
+- A sessão ativa utiliza `sessionStorage` na aba do navegador.
+- Sessões antigas em `localStorage` são ignoradas.
+- Sair não apaga o cadastro, as respostas e o progresso, que permanecem no navegador de origem.
+- Não há sincronização entre dispositivos.
+- O ambiente educativo não possui servidor de autenticação nem banco de dados centralizado.
+
+### Segurança da autenticação
+
+A senha demonstrativa é processada com SHA-256 localmente, sem proteção profissional de contas.
+
+Sem suporte à API necessária, o cadastro e o login ficam indisponíveis.
+
+Registros antigos incompatíveis são preservados, mas não permitem login.
+
 As atividades educativas de digitação e criação de senhas fictícias são realizadas no navegador.
 
-O cadastro é demonstrativo e opcional. Use somente dados fictícios e uma senha exclusiva para a demonstração. É possível estudar e responder aos quizzes sem conta. Em computadores compartilhados, prefira estudar sem cadastro e use **Sair** ao terminar.
+### Serviços externos
 
-A sessão ativa usa `sessionStorage` na aba. Sessões antigas em `localStorage` são ignoradas. Sair não apaga o cadastro, as respostas e o progresso, que permanecem no navegador de origem. Não há sincronização entre dispositivos. A senha demonstrativa é processada com SHA-256 localmente, sem proteção profissional de contas. Sem suporte à API necessária, o cadastro e o login ficam indisponíveis. Registros antigos incompatíveis são preservados, mas não permitem login. A pesquisa e o formulário de avaliação usam serviços externos.
+A pesquisa na internet e o formulário de avaliação utilizam serviços externos.
 
 O formulário de contato depende da configuração de um endereço de e-mail e, quando habilitado por meio de `mailto:`, utiliza o aplicativo de e-mail do visitante para preparar uma mensagem.
 
@@ -337,17 +509,35 @@ O formulário de contato depende da configuração de um endereço de e-mail e, 
 
 A inclusão digital é importante para ampliar o acesso à informação, à educação, à comunicação e aos serviços disponíveis na internet.
 
-O projeto **Formando Cidadãos Digitais** busca contribuir para a redução das dificuldades enfrentadas por pessoas que ainda não possuem familiaridade com tecnologias digitais.
+Ao oferecer conteúdos introdutórios e acessíveis, a iniciativa busca reduzir as dificuldades enfrentadas por pessoas com pouca familiaridade com tecnologias digitais, estimulando a autonomia, a confiança e a participação no ambiente digital.
 
-Ao oferecer conteúdos introdutórios e acessíveis, a iniciativa pretende estimular a autonomia, a confiança e a participação no ambiente digital.
+### Objetivos de Desenvolvimento Sustentável (ODS)
+
+O projeto está relacionado aos seguintes Objetivos de Desenvolvimento Sustentável da Organização das Nações Unidas (ONU):
+
+- **ODS 4 — Educação de Qualidade:** incentivo ao aprendizado e ao desenvolvimento de competências digitais.
+- **ODS 9 — Indústria, Inovação e Infraestrutura:** utilização da tecnologia como instrumento de inovação e acesso à informação.
+- **ODS 10 — Redução das Desigualdades:** promoção da inclusão digital e ampliação das oportunidades de acesso ao conhecimento.
 
 ---
 
-## 🎓 Contexto acadêmico
+## 🎓 Evolução acadêmica do projeto
 
-Este projeto foi desenvolvido no contexto da disciplina **Atividade Extensionista III**, com finalidade educativa e social.
+O desenvolvimento do projeto foi organizado em três etapas complementares.
 
-A proposta relaciona conhecimentos de desenvolvimento web à promoção da inclusão digital, buscando disponibilizar um recurso de aprendizagem que possa beneficiar a comunidade.
+### Atividade Extensionista I
+
+Identificação de necessidades relacionadas à inclusão digital, levantamento de dificuldades e compreensão do contexto social da problemática estudada.
+
+### Atividade Extensionista II
+
+Planejamento de uma solução educativa, definição dos requisitos e organização da proposta de um ambiente destinado ao aprendizado de conhecimentos digitais básicos.
+
+### Atividade Extensionista III
+
+Evolução do planejamento anterior, desenvolvimento e implementação do ambiente educativo, aplicação de práticas de engenharia de software, realização de testes e disponibilização da solução para a comunidade.
+
+O projeto integra conhecimentos de desenvolvimento web, engenharia de software, gerenciamento de projetos, acessibilidade e segurança digital à promoção da inclusão social.
 
 ---
 
@@ -355,9 +545,9 @@ A proposta relaciona conhecimentos de desenvolvimento web à promoção da inclu
 
 O **Formando Cidadãos Digitais** demonstra como tecnologias web podem ser utilizadas para desenvolver recursos educativos acessíveis.
 
-A plataforma reúne conteúdos de informática básica, navegação na internet e segurança digital, incentivando o aprendizado e a autonomia de pessoas iniciantes.
+A iniciativa busca aproximar os conhecimentos adquiridos no ambiente acadêmico das necessidades da comunidade, utilizando a tecnologia como instrumento de educação e inclusão social.
 
-O projeto poderá ser ampliado futuramente com novas aulas, atividades e recursos de acessibilidade.
+O projeto poderá ser ampliado futuramente com novas aulas, atividades e recursos de acessibilidade, considerando as necessidades identificadas e os feedbacks dos participantes.
 
 ---
 
