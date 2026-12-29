@@ -1,0 +1,12 @@
+/* Páginas "Na prática" e "Glossário" */
+.praticas .container { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.atalhos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.atalhos a { padding: .5rem 1rem; border: 2px solid #1f5fbf; border-radius: 999px; text-decoration: none; font-weight: 700; color: inherit; }
+.licao { border-top: 1px solid rgba(127, 127, 127, .35); }
+.passos li { margin: .6rem 0; }
+.dica { padding: 1rem; margin: 1rem 0; border-left: 5px solid #1f5fbf; border-radius: 8px; background: rgba(31, 95, 191, .12); }
+.dica.alerta { border-left-color: #c0392b; background: rgba(192, 57, 43, .12); }
+.glossario-busca { display: block; width: 100%; max-width: 420px; padding: .6rem; margin: .4rem 0 1rem; font: inherit; box-sizing: border-box; }
+.termo { padding: .75rem 0; border-bottom: 1px solid rgba(127, 127, 127, .35); }
+.termo dt { font-weight: 700; }
+.termo dd { margin: .25rem 0 0; }

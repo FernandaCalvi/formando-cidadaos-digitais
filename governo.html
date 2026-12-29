@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda segurança digital: como criar senhas fortes, reconhecer golpes, identificar links suspeitos e proteger seus dados pessoais."
+    >
+
+    <title>Serviços digitais do governo | Formando Cidadãos Digitais</title>
+
+    <!-- CSS compartilhado -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- CSS exclusivo desta página -->
+    <link rel="stylesheet" href="css/seguranca.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a href="informatica.html">
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a
+                            href="seguranca.html"
+                           
+                        >
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html" aria-current="page">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="trilha-apresentacao">
+            <div class="container">
+                <span class="trilha-etiqueta">TRILHA EXTRA</span>
+                <h1>🏛️ Serviços digitais do governo</h1>
+                <p>Aprenda a usar o gov.br, o Meu INSS e outros serviços oficiais com segurança, sem cair em golpes.</p>
+            </div>
+        </section>
+
+        <section class="trilha-conteudo">
+            <div class="container">
+
+                <div class="trilha-introducao">
+                    <h2>Resolva mais coisas pelo celular!</h2>
+                    <p>Hoje muitos serviços públicos funcionam pela internet. Saber usá-los economiza tempo e ajuda a exercer seus direitos como cidadão.</p>
+                    <p>Esta é uma <strong>trilha extra</strong>: ela fica registrada no seu progresso, mas não é necessária para o certificado.</p>
+                </div>
+
+                <!-- AULA 01 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 01</span>
+
+                    <h2>O que são serviços digitais do governo?</h2>
+
+                    <p>São serviços públicos que você usa pelo celular ou pelo computador, sem precisar ir até um balcão. Pela internet, é possível consultar informações, emitir documentos e fazer pedidos em qualquer horário.</p>
+                    <p>A porta de entrada para muitos deles é a conta <strong>gov.br</strong>, que usa o seu CPF e uma senha.</p>
+                    <h3>Exemplos de serviços</h3>
+                    <ul>
+                        <li><strong>Meu INSS:</strong> consultar benefícios e agendar atendimento.</li>
+                        <li><strong>Carteira de Trabalho Digital:</strong> ver seus vínculos de trabalho.</li>
+                        <li><strong>CNH Digital:</strong> a carteira de motorista no celular.</li>
+                        <li><strong>Meu SUS Digital:</strong> consultar vacinas e informações de saúde.</li>
+                        <li><strong>e-Título:</strong> o título de eleitor no celular.</li>
+                        <li><strong>Receita Federal:</strong> consultar a situação do CPF.</li>
+                    </ul>
+                    <h3>Por que usar?</h3>
+                    <ul>
+                        <li>Evita filas e deslocamentos.</li>
+                        <li>Funciona em qualquer dia e horário.</li>
+                        <li>Seus documentos ficam no celular.</li>
+                    </ul>
+                    <p>Alguns serviços exigem uma conta gov.br de nível mais alto (prata ou ouro). O próprio aplicativo mostra o que falta fazer.</p>
+                    <div class="atividade">
+                        <h3>✍️ Vamos refletir?</h3>
+                        <p>Pense em um serviço do governo que você, ou alguém da sua família, já precisou usar. Ele poderia ser resolvido pelo celular?</p>
+                    </div>
+
+                </article>
+
+                <!-- AULA 02 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 02</span>
+
+                    <h2>Como saber se um site ou aplicativo é oficial?</h2>
+
+                    <p>Golpistas criam sites e mensagens que imitam o governo para roubar dados e dinheiro. Algumas verificações simples ajudam a se proteger.</p>
+
+                    <figure class="figura-aula">
+                        <img src="img/passos-governo-oficial.svg" alt="Passo a passo animado: Digite o endereço você mesmo; Veja se termina em .gov.br; Desconfie de pedido de Pix por mensagem; Não passe senha nem códigos; Na dúvida, use só canais oficiais" width="600" height="384" loading="lazy">
+                        <figcaption>Como saber se um site é oficial: cada passo acende na sua vez.</figcaption>
+                    </figure>
+
+                    <h3>Sinais de alerta</h3>
+                    <ul>
+                        <li>Mensagem dizendo que um benefício foi bloqueado e que você precisa pagar para liberar.</li>
+                        <li>Pedido de senha, código de segurança ou foto de documento por mensagem ou ligação.</li>
+                        <li>Link recebido por WhatsApp ou SMS que leva a uma página parecida com a oficial.</li>
+                        <li>Endereço com erros ou com outras terminações, como <em>.com</em> ou <em>.net</em>.</li>
+                    </ul>
+                    <p>Os aplicativos oficiais devem ser baixados na loja do seu celular. Confira o nome do desenvolvedor antes de instalar.</p>
+                    <div class="atividade">
+                        <h3>✍️ O que fazer nessa situação?</h3>
+                        <p>Você recebe uma mensagem: <em>"Seu benefício foi bloqueado. Pague R$ 50 por Pix para liberar."</em></p>
+                        <ol>
+                            <li>Não pague e não clique no link.</li>
+                            <li>Desconfie: um órgão oficial não pede Pix por mensagem para liberar benefício.</li>
+                            <li>Abra o aplicativo ou o site oficial digitando você mesmo o endereço e confira a sua situação.</li>
+                            <li>Se você já pagou, avise o banco imediatamente.</li>
+                        </ol>
+                    </div>
+
+                </article>
+
+                <!-- AULA 03 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 03</span>
+
+                    <h2>Meu INSS e Carteira de Trabalho Digital</h2>
+
+                    <p>O <strong>Meu INSS</strong> é o aplicativo e o site para consultar e pedir serviços do INSS, como ver extratos e agendar atendimento. A <strong>Carteira de Trabalho Digital</strong> mostra os seus vínculos de trabalho.</p>
+                    <p>Nos dois você entra com a conta gov.br.</p>
+
+                    <figure class="figura-aula">
+                        <img src="img/passos-meuinss.svg" alt="Passo a passo animado: Abra o app ou o site oficial; Toque em Entrar com gov.br; Informe seu CPF e sua senha; Digite o código de segurança, se pedido; Escolha o serviço, como Extrato" width="600" height="384" loading="lazy">
+                        <figcaption>Entrar no Meu INSS: cada passo acende na sua vez.</figcaption>
+                    </figure>
+
+                    <h3>Cuidados</h3>
+                    <ul>
+                        <li>Consultar e agendar pelo Meu INSS é gratuito. Desconfie de quem cobra para "conseguir uma vaga" ou "liberar" um benefício.</li>
+                        <li>Se alguém ligar dizendo ser do INSS e pedir o código que chegou por SMS, <strong>desligue</strong>. Esse código nunca deve ser passado.</li>
+                        <li>Se precisar de ajuda, peça a alguém de confiança e use sempre o aplicativo ou o site oficial.</li>
+                    </ul>
+                    <div class="atividade">
+                        <h3>✍️ Vamos praticar?</h3>
+                        <p>Se você já tem conta gov.br, entre no Meu INSS e veja onde fica a opção de consultar o extrato. Se ainda não tem, crie a conta pelo site oficial gov.br e volte depois.</p>
+                    </div>
+
+                </article>
+
+                <!-- AULA 04 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 04</span>
+
+                    <h2>Documentos e saúde no celular</h2>
+
+                    <p>Muitos documentos têm versão digital oficial, como a CNH Digital, o e-Título e a carteira de vacinação no Meu SUS Digital. Eles ficam no celular e podem ser mostrados quando necessário.</p>
+                    <h3>Como proteger seus documentos digitais</h3>
+                    <ul>
+                        <li>Use bloqueio de tela no celular, com senha ou digital.</li>
+                        <li>Baixe os aplicativos apenas da loja oficial e mantenha-os atualizados.</li>
+                        <li>Não envie foto ou print de documentos a desconhecidos: golpistas usam esses dados.</li>
+                        <li>Se o celular for perdido ou roubado, troque a senha do gov.br e avise a operadora.</li>
+                    </ul>
+                    <div class="atividade">
+                        <h3>✍️ Checklist de segurança</h3>
+                        <ul>
+                            <li>☐ Meu celular tem bloqueio de tela.</li>
+                            <li>☐ Só instalo aplicativos da loja oficial.</li>
+                            <li>☐ Não envio fotos de documentos a quem não conheço.</li>
+                            <li>☐ Nunca passo códigos recebidos por SMS.</li>
+                        </ul>
+                    </div>
+
+                </article>
+
+                <!-- QUESTIONÁRIO INTERATIVO -->
+                <section class="quiz" aria-labelledby="titulo-quiz">
+
+                    <h2 id="titulo-quiz">🧠 Vamos revisar o que aprendemos?</h2>
+
+                    <p>Responda às perguntas abaixo e descubra o quanto você aprendeu sobre os serviços digitais do governo.</p>
+
+                    <form id="quiz-governo">
+
+                        <fieldset>
+                            <legend>1. Qual destes endereços é de um site do governo?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="a">
+                                meuinss-oficial.com
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="b">
+                                gov-beneficios.net
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="c">
+                                gov.br
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>2. Você recebe uma mensagem pedindo um Pix para liberar um benefício. O que fazer?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="a">
+                                Pagar rápido, para não perder o benefício
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="b">
+                                Não pagar e conferir a situação no aplicativo ou site oficial
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="c">
+                                Enviar o CPF e a senha para a pessoa
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>3. Para que serve a conta gov.br?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="a">
+                                Entrar em vários serviços do governo com um único cadastro
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="b">
+                                Guardar as fotos do celular
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="c">
+                                Fazer ligações gratuitas
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>4. Alguém liga dizendo ser do INSS e pede o código que chegou por SMS. O que fazer?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="a">
+                                Passar o código para confirmar a identidade
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="b">
+                                Passar só os três primeiros números
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="c">
+                                Desligar e não passar o código a ninguém
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>5. Qual é uma vantagem dos serviços digitais do governo?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="a">
+                                Dispensam o uso de senha
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="b">
+                                Evitam filas e podem ser usados a qualquer hora, pelo celular
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="c">
+                                Permitem compartilhar a senha com a família
+                            </label>
+                        </fieldset>
+
+                        <button type="submit" class="botao">Conferir respostas</button>
+
+                        <button type="button" id="quiz-limpar" class="botao-card">Limpar e responder de novo</button>
+
+                    </form>
+
+                    <div id="resultado-quiz" class="quiz-resultado" role="status" aria-live="polite"></div>
+
+                </section>
+
+                <div class="trilha-navegacao">
+                    <h2>Parabéns por concluir esta trilha extra! 🎉</h2>
+                    <p>Agora você sabe usar serviços oficiais com mais segurança e confiança.</p>
+                    <a href="seguranca.html" class="botao botao-secundario">← Trilha anterior</a>
+                    <a href="index.html" class="botao">Voltar ao início</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo desta página -->
+    <script src="js/governo.js"></script>
+
+</body>
+</html>

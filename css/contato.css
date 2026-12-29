@@ -1,0 +1,366 @@
+
+/* =========================================
+   PÁGINA DE CONTATO
+   Formando Cidadãos Digitais
+========================================= */
+
+/* =========================================
+   APRESENTAÇÃO
+========================================= */
+
+.contato-apresentacao {
+    background: var(--azul-claro);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.contato-apresentacao .container {
+    max-width: 950px;
+}
+
+.contato-etiqueta {
+    display: inline-block;
+    color: var(--azul-principal);
+    font-size: calc(14px * var(--escala-fonte));
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.contato-apresentacao h1 {
+    color: var(--titulo);
+    font-size: calc(
+        clamp(32px, 4vw, 48px) * var(--escala-fonte)
+    );
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.contato-apresentacao p {
+    max-width: 780px;
+    margin: 0 auto;
+    font-size: calc(19px * var(--escala-fonte));
+    line-height: 1.6;
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.contato-conteudo {
+    padding: 60px 0 80px;
+}
+
+.contato-conteudo .container {
+    max-width: 1150px;
+}
+
+.contato-introducao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contato-introducao h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.contato-introducao p {
+    max-width: 720px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* =========================================
+   COLUNAS EQUILIBRADAS
+========================================= */
+
+.contato-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.contato-card {
+    min-width: 0;
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.contato-card h2 {
+    color: var(--titulo);
+    font-size: calc(24px * var(--escala-fonte));
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.contato-card p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.contato-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-formulario label {
+    font-weight: bold;
+    color: var(--titulo);
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+    background: var(--superficie);
+    color: var(--texto);
+    font-family: inherit;
+    font-size: calc(16px * var(--escala-fonte));
+    line-height: 1.5;
+}
+
+.campo-formulario textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus,
+.campo-formulario textarea:focus {
+    outline: 3px solid #79b8eb;
+    outline-offset: 2px;
+}
+
+.campo-ajuda {
+    font-size: calc(14px * var(--escala-fonte));
+    line-height: 1.5;
+    color: var(--texto);
+}
+
+.contato-formulario .botao {
+    align-self: flex-start;
+    border: 0;
+    cursor: pointer;
+}
+
+/* =========================================
+   AVISOS E RESULTADOS
+========================================= */
+
+.contato-aviso {
+    background: var(--azul-claro);
+    border-left: 5px solid #1769aa;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+.contato-aviso p {
+    margin: 0;
+}
+
+.contato-resultado {
+    background: var(--verde-claro);
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.contato-resultado:empty {
+    display: none;
+}
+
+/* =========================================
+   INFORMAÇÕES LATERAIS
+========================================= */
+
+.contato-informacao {
+    background: var(--azul-claro);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 15px;
+}
+
+.contato-informacao h3 {
+    color: var(--titulo);
+    font-size: calc(18px * var(--escala-fonte));
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.contato-informacao p {
+    line-height: 1.55;
+    margin: 0;
+}
+
+.contato-informacao p + p {
+    margin-top: 12px;
+}
+
+.contato-informacao a {
+    color: var(--azul-principal);
+    font-weight: bold;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   PERGUNTAS FREQUENTES
+========================================= */
+
+.faq {
+    margin-top: 45px;
+}
+
+.faq h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.faq-introducao {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.faq-item summary {
+    color: var(--titulo);
+    font-weight: bold;
+    padding: 20px 25px;
+    cursor: pointer;
+    font-size: calc(18px * var(--escala-fonte));
+    line-height: 1.5;
+}
+
+.faq-item summary:hover {
+    background: var(--azul-claro);
+}
+
+.faq-item summary:focus-visible {
+    outline: 3px solid #79b8eb;
+    outline-offset: -3px;
+}
+
+.faq-resposta {
+    padding: 0 25px 23px;
+}
+
+.faq-resposta p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.faq-resposta a {
+    color: var(--azul-principal);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* =========================================
+   MENSAGEM FINAL
+========================================= */
+
+.contato-final {
+    text-align: center;
+    background: var(--azul-claro);
+    border-radius: 18px;
+    padding: 45px 25px;
+    margin-top: 45px;
+}
+
+.contato-final h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    margin-bottom: 15px;
+}
+
+.contato-final p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 850px) {
+
+    .contato-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .contato-apresentacao {
+        padding: 45px 15px;
+    }
+
+    .contato-conteudo {
+        padding: 40px 0 60px;
+    }
+
+    .contato-card {
+        padding: 22px 18px;
+    }
+
+    .contato-informacao {
+        padding: 18px;
+    }
+
+    .contato-formulario .botao {
+        width: 100%;
+        text-align: center;
+    }
+
+    .faq-item summary {
+        padding: 20px 18px;
+    }
+
+    .faq-resposta {
+        padding: 0 18px 20px;
+    }
+
+    .contato-final {
+        padding: 35px 18px;
+    }
+}

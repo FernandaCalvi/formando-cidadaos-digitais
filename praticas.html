@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda informática básica de forma simples: conheça o computador, o teclado, o mouse e seus primeiros passos."
+    >
+
+    <title>Na prática | Formando Cidadãos Digitais</title>
+
+    <!-- Estilos compartilhados -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- Estilos exclusivos da página -->
+    <link rel="stylesheet" href="css/praticas.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a
+                            href="informatica.html"
+                        >
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a href="seguranca.html">
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html" aria-current="page">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main class="praticas">
+        <div class="container">
+            <h1>Aprendendo na prática</h1>
+            <p>Passo a passo para usar WhatsApp, gov.br, Pix, e-mail, senhas e videochamada com segurança, e para não cair em golpes e notícias falsas. As telas podem mudar um pouco conforme o aparelho e a versão do aplicativo.</p>
+            <nav class="atalhos" aria-label="Neste assunto">
+                <a href="#whatsapp">WhatsApp</a>
+                <a href="#govbr">gov.br</a>
+                <a href="#pix">Pix</a>
+                <a href="#email">E-mail</a>
+                <a href="#senhas">Senhas</a>
+                <a href="#videochamada">Videochamada</a>
+                <a href="#noticias">Notícias falsas</a>
+                <a href="#golpes">Golpes comuns</a>
+                <a href="glossario.html">Glossário</a>
+            </nav>
+        </div>
+
+        <section class="licao container" id="whatsapp">
+            <h2>💬 WhatsApp</h2>
+            <p>O WhatsApp serve para conversar por mensagens, fotos, áudios e chamadas de voz ou vídeo, usando a internet.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-whatsapp.svg" alt="Passo a passo animado: Abra o WhatsApp; Toque em nova conversa; Escolha o contato; Digite a mensagem; Toque na seta verde" width="600" height="384" loading="lazy">
+                <figcaption>Enviar uma mensagem no WhatsApp: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Abra o WhatsApp.</strong> Toque no ícone verde com um telefone dentro, na tela do celular.</li><li><strong>Toque em nova conversa.</strong> É o botão redondo (balão ou lápis) no canto da tela.</li><li><strong>Escolha o contato.</strong> Procure o nome da pessoa na lista e toque nele.</li><li><strong>Digite a mensagem.</strong> Toque na barra de baixo, escreva o texto e confira se está certo.</li><li><strong>Toque na seta verde.</strong> A mensagem é enviada. Os dois tracinhos mostram que ela chegou.</li></ol>
+            <h3>Outras ações úteis</h3>
+            <ul>
+                <li><strong>Enviar foto:</strong> toque no clipe (ou no ícone da câmera) ao lado da barra de digitar.</li>
+                <li><strong>Gravar áudio:</strong> segure o ícone do microfone, fale e solte para enviar.</li>
+                <li><strong>Ligar ou chamar por vídeo:</strong> use os ícones de telefone e câmera no alto da conversa.</li>
+            </ul>
+            <p class="dica alerta"><strong>Cuidado:</strong> o WhatsApp manda um código de 6 dígitos por SMS quando alguém tenta entrar na sua conta. <strong>Nunca</strong> passe esse código a ninguém. Se quiser mais proteção, ative a <em>verificação em duas etapas</em> nas configurações da conta.</p>
+        </section>
+
+        <section class="licao container" id="govbr">
+            <h2>🏛️ gov.br</h2>
+            <p>O gov.br é a conta única para usar serviços do governo pela internet, como o Meu INSS, a Carteira de Trabalho Digital e a CNH Digital. Você entra com o seu CPF.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-govbr.svg" alt="Passo a passo animado: Abra o navegador; Digite gov.br; Toque em Entrar com gov.br; Informe seu CPF; Digite sua senha" width="600" height="384" loading="lazy">
+                <figcaption>Entrar no gov.br: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Abra o navegador.</strong> Toque no navegador (como o Chrome) e vá até a barra de endereço.</li><li><strong>Digite gov.br.</strong> O endereço oficial termina em .gov.br. Desconfie de endereços parecidos.</li><li><strong>Toque em Entrar com gov.br.</strong> O botão fica no alto da página.</li><li><strong>Informe seu CPF.</strong> Digite os números do CPF e toque em Continuar.</li><li><strong>Digite sua senha.</strong> Ela é só sua. Nenhum órgão do governo pede senha por mensagem ou ligação.</li></ol>
+            <h3>Ainda não tenho conta</h3>
+            <p>Na página de entrada, escolha <em>Crie sua conta</em> e siga as instruções. Pode ser pedido que você confirme sua identidade, por exemplo com uma foto do rosto. Alguns serviços exigem uma conta de nível mais alto (prata ou ouro).</p>
+            <p class="dica alerta"><strong>Cuidado:</strong> o governo não pede senha, código ou dinheiro por WhatsApp, SMS ou ligação. Sempre digite o endereço você mesmo e confira o final <strong>.gov.br</strong>. As telas podem mudar um pouco com o tempo.</p>
+        </section>
+
+        <section class="licao container" id="pix">
+            <h2>💸 Pix</h2>
+            <p>O Pix transfere dinheiro na hora, a qualquer dia e horário, pelo aplicativo do seu banco. Para receber, você compartilha uma <em>chave Pix</em>.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-pix.svg" alt="Passo a passo animado: Abra o app do seu banco; Toque em Pix e depois em Pagar; Chave ou QR Code; Confira o NOME e o valor; Confirme com sua senha" width="600" height="384" loading="lazy">
+                <figcaption>Pagar com Pix: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Abra o app do seu banco.</strong> Use só o aplicativo oficial, baixado na loja do celular.</li><li><strong>Toque em Pix e depois em Pagar.</strong> O nome do botão pode mudar um pouco de banco para banco.</li><li><strong>Chave ou QR Code.</strong> Digite a chave (CPF, telefone, e-mail ou chave aleatória) ou leia o QR Code.</li><li><strong>Confira o NOME e o valor.</strong> Veja se o nome na tela é mesmo de quem vai receber.</li><li><strong>Confirme com sua senha.</strong> Depois de confirmado, o dinheiro chega na hora e não se desfaz com facilidade.</li></ol>
+            <h3>Cuidados com o Pix</h3>
+            <ul>
+                <li>Confira sempre o <strong>nome do destinatário</strong> antes de confirmar.</li>
+                <li>Ninguém ganha prêmio ou empréstimo <em>pagando</em> um Pix antes. Isso é golpe.</li>
+                <li>Comprovante em imagem pode ser falso: confira no seu app se o dinheiro realmente entrou.</li>
+                <li>Muitos bancos permitem diminuir o limite do Pix, principalmente à noite. Veja nas configurações do seu app.</li>
+            </ul>
+            <p class="dica alerta"><strong>Fez um Pix para golpista?</strong> Avise o banco imediatamente, pelo aplicativo ou pelo telefone oficial. Quanto mais rápido, maiores as chances de ajuda.</p>
+        </section>
+
+        <section class="licao container" id="email">
+            <h2>✉️ E-mail</h2>
+            <p>O e-mail é usado para receber avisos, documentos e para conversar por escrito. Também é com ele que você cria contas em sites e aplicativos.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-email.svg" alt="Passo a passo animado: Abra o aplicativo de e-mail; Toque em Escrever; Digite o endereço no campo Para; Escreva o assunto e a mensagem; Toque no aviãozinho para enviar" width="600" height="384" loading="lazy">
+                <figcaption>Enviar um e-mail: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Abra o aplicativo de e-mail.</strong> Pode ser o Gmail ou o Outlook, no celular ou no computador.</li><li><strong>Toque em Escrever.</strong> Costuma ser um botão com um lápis ou o sinal de +.</li><li><strong>Digite o endereço no campo Para.</strong> Confira cada letra: um erro envia a mensagem para outra pessoa.</li><li><strong>Escreva o assunto e a mensagem.</strong> O assunto diz, em poucas palavras, do que se trata.</li><li><strong>Toque no aviãozinho para enviar.</strong> O ícone de aviãozinho de papel envia a mensagem.</li></ol>
+            <h3>Dicas</h3>
+            <ul>
+                <li><strong>Enviar um arquivo ou foto:</strong> toque no clipe (anexo) antes de enviar.</li>
+                <li><strong>Spam:</strong> mensagens de propaganda ou golpe vão para a pasta Spam. Não responda a elas.</li>
+            </ul>
+            <p class="dica alerta"><strong>Cuidado com e-mail falso:</strong> desconfie de mensagens com urgência ("sua conta será bloqueada"), erros de português, remetente estranho ou anexo que você não esperava. Bancos e órgãos do governo não pedem senha por e-mail. Na dúvida, não clique no link e entre direto no site ou aplicativo oficial.</p>
+        </section>
+
+        <section class="licao container" id="senhas">
+            <h2>🔑 Senhas seguras</h2>
+            <p>A senha é a chave das suas contas. Uma senha fraca facilita a vida de quem tenta invadir o seu WhatsApp, e-mail ou banco.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-senhas.svg" alt="Passo a passo animado: Use 12 ou mais caracteres; Misture letras, números e símbolos; Evite datas e nomes; Uma senha diferente em cada conta; Ative a verificação em duas etapas" width="600" height="384" loading="lazy">
+                <figcaption>Como criar uma senha forte: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Use 12 ou mais caracteres.</strong> Quanto mais longa, mais difícil de adivinhar.</li><li><strong>Misture letras, números e símbolos.</strong> Maiúsculas, minúsculas, números e sinais como ! ? #.</li><li><strong>Evite datas e nomes.</strong> Nada de aniversário, nome de filho ou 123456.</li><li><strong>Uma senha diferente em cada conta.</strong> Assim, se uma vazar, as outras continuam seguras.</li><li><strong>Ative a verificação em duas etapas.</strong> Além da senha, a conta pede um código enviado ao celular.</li></ol>
+            <h3>Uma ideia fácil de lembrar</h3>
+            <p>Crie uma <strong>frase-senha</strong>: junte palavras e números que só façam sentido para você, como <em>Meu-gato-dorme-as-9h!</em>. Use este exemplo só como inspiração e crie a sua.</p>
+            <ul>
+                <li>Se tiver muitas senhas, use um <strong>gerenciador de senhas</strong> (o do próprio navegador ou celular ajuda), que guarda tudo com segurança.</li>
+                <li>Nunca passe sua senha ou os códigos recebidos por SMS a ninguém, nem a quem diz ser do banco ou do suporte.</li>
+            </ul>
+            <p class="dica"><strong>Verificação em duas etapas:</strong> mesmo que descubram a sua senha, sem o código enviado ao seu celular a pessoa não entra. Procure essa opção nas configurações de segurança da conta.</p>
+        </section>
+
+        <section class="licao container" id="videochamada">
+            <h2>🎥 Videochamada</h2>
+            <p>A videochamada permite ver e conversar com alguém à distância. Dá para fazer pelo WhatsApp ou por programas como o Google Meet, que funcionam por um link.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-videochamada.svg" alt="Passo a passo animado: Abra o link que a pessoa enviou; Permita câmera e microfone; Escolha como aparecer; Toque em Participar; Use o microfone só para falar" width="600" height="384" loading="lazy">
+                <figcaption>Entrar em uma videochamada: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Abra o link que a pessoa enviou.</strong> Confira se veio de alguém que você conhece.</li><li><strong>Permita câmera e microfone.</strong> O celular pergunta, e você toca em Permitir.</li><li><strong>Escolha como aparecer.</strong> Os botões ligam e desligam a câmera e o microfone.</li><li><strong>Toque em Participar.</strong> Se pedirem, aguarde a pessoa aceitar a sua entrada.</li><li><strong>Use o microfone só para falar.</strong> Deixar mudo reduz o barulho para todos.</li></ol>
+            <h3>Dicas</h3>
+            <ul>
+                <li><strong>No WhatsApp:</strong> abra a conversa e toque no ícone de câmera, no alto da tela.</li>
+                <li>Procure um lugar com boa luz e com o rosto à vista.</li>
+                <li>Use fones de ouvido para escutar melhor e atrapalhar menos os outros.</li>
+                <li>Prefira Wi-Fi para a imagem não travar e para não gastar seus dados.</li>
+            </ul>
+            <p class="dica alerta"><strong>Cuidado:</strong> não entre em chamadas ou links enviados por desconhecidos, e não mostre documentos, senhas ou dados do banco na câmera.</p>
+        </section>
+
+        <section class="licao container" id="noticias">
+            <h2>📰 Notícias falsas</h2>
+            <p>Notícias falsas (<em>fake news</em>) parecem verdadeiras e se espalham rápido por WhatsApp e redes sociais. Compartilhar algo falso pode enganar parentes e amigos, mesmo sem querer.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-noticias.svg" alt="Passo a passo animado: Pare antes de compartilhar; Veja quem publicou; Procure em outros sites confiáveis; Confira a data e leia até o fim; Desconfie do que causa raiva ou medo" width="600" height="384" loading="lazy">
+                <figcaption>Como conferir uma notícia: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Pare antes de compartilhar.</strong> Notícia falsa se espalha quando passamos adiante sem pensar.</li><li><strong>Veja quem publicou.</strong> É um veículo conhecido ou um perfil que você nunca viu?</li><li><strong>Procure em outros sites confiáveis.</strong> Se for verdade, outros veículos também vão noticiar.</li><li><strong>Confira a data e leia até o fim.</strong> Notícia antiga pode ser passada como se fosse nova.</li><li><strong>Desconfie do que causa raiva ou medo.</strong> Textos assim são feitos para você compartilhar sem checar.</li></ol>
+            <h3>Onde conferir</h3>
+            <ul>
+                <li>Veja se o assunto aparece em sites de notícia conhecidos.</li>
+                <li>Procure em agências de checagem, como a <strong>Agência Lupa</strong> e o <strong>Aos Fatos</strong>, que verificam boatos.</li>
+                <li>Sem fonte, sem data ou sem autor? Desconfie.</li>
+            </ul>
+            <p class="dica"><strong>Regra de ouro:</strong> na dúvida, não compartilhe.</p>
+        </section>
+
+        <section class="licao container" id="golpes">
+            <h2>🚨 Golpes comuns</h2>
+            <p>Golpistas usam mensagens, ligações e sites falsos para enganar. Conhecer os golpes mais comuns ajuda a não cair neles.</p>
+            <figure class="figura-aula">
+                <img src="img/passos-golpes.svg" alt="Passo a passo animado: Desconfie de pressa e de prêmios fáceis; Não clique em links que você não pediu; Nunca passe senha, código ou token; Confirme ligando para a pessoa; Na dúvida, peça ajuda" width="600" height="384" loading="lazy">
+                <figcaption>5 regras para evitar golpes: cada passo acende na sua vez.</figcaption>
+            </figure>
+            <ol class="passos"><li><strong>Desconfie de pressa e de prêmios fáceis.</strong> Golpistas criam urgência para você não pensar.</li><li><strong>Não clique em links que você não pediu.</strong> Mesmo que venham de um conhecido: a conta dele pode ter sido clonada.</li><li><strong>Nunca passe senha, código ou token.</strong> Nem por mensagem, nem por ligação, nem para o banco.</li><li><strong>Confirme ligando para a pessoa.</strong> Use o número que você já tinha, não o novo.</li><li><strong>Na dúvida, peça ajuda.</strong> Fale com alguém de confiança antes de pagar ou clicar.</li></ol>
+            <h3>Os golpes mais comuns</h3>
+            <ul><li><strong>Falso parente:</strong> Mensagem de um número novo (“oi, mãe, mudei de número”) pedindo dinheiro com urgência. <em>O que fazer:</em> Ligue para o número antigo da pessoa antes de pagar.</li><li><strong>Falsa central do banco:</strong> Ligação dizendo que sua conta foi invadida e pedindo senha ou transferência “para proteger o dinheiro”. <em>O que fazer:</em> O banco nunca pede senha. Desligue e ligue para o número do seu cartão.</li><li><strong>Prêmio, sorteio e encomenda parada:</strong> Mensagem com link dizendo que você ganhou algo ou que precisa pagar uma taxa para receber. <em>O que fazer:</em> Não clique e não pague.</li><li><strong>Código do WhatsApp:</strong> Alguém pede o código de 6 dígitos que chegou no seu celular. Com ele, clonam sua conta. <em>O que fazer:</em> Nunca compartilhe esse código.</li><li><strong>Loja falsa e oferta boa demais:</strong> Produtos muito baratos em sites desconhecidos ou com endereço parecido com o de lojas conhecidas. <em>O que fazer:</em> Confira o endereço e pesquise a reputação da loja.</li><li><strong>Emprego ou investimento fácil:</strong> Promessa de ganho rápido, pedindo pagamento adiantado. <em>O que fazer:</em> Desconfie de quem promete lucro sem risco.</li></ul>
+            <div class="dica" id="golpe-ou-verdade">
+                <h3>🎯 Golpe ou seguro? Teste-se</h3>
+                <p id="gv-msg"></p>
+                <p>
+                    <button type="button" class="botao" id="gv-golpe">É golpe</button>
+                    <button type="button" class="botao botao-secundario" id="gv-seguro">Parece seguro</button>
+                </p>
+                <p id="gv-fb" role="status" aria-live="polite"></p>
+                <p><button type="button" class="botao-card" id="gv-prox" hidden>Próxima mensagem</button></p>
+            </div>
+            <h3>Fui vítima. E agora?</h3>
+            <ul>
+                <li>Avise o banco na hora, pelos canais oficiais.</li>
+                <li>Guarde prints das conversas, comprovantes e do número do golpista.</li>
+                <li>Registre um boletim de ocorrência (muitos estados têm delegacia online).</li>
+                <li>Se clonaram seu WhatsApp, peça ajuda para recuperar a conta e avise seus contatos.</li>
+            </ul>
+        </section>
+        <section class="avaliacao" aria-labelledby="titulo-avaliacao">
+            <div class="container">
+                <h2 id="titulo-avaliacao">Sua opinião ajuda!</h2>
+                <p class="av-texto">Responda a uma pesquisa rápida (aproximadamente 5 a 8 minutos, sem nome e sem dados pessoais) e ajude a melhorar o projeto.</p>
+                <p class="av-botao">
+                    <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdXH-cDKJn4f_tKA3FfTSvhtnREY5Pu-tSUncniz98JDkH5ag/viewform" target="_blank" rel="noopener noreferrer">Avaliar o projeto (abre em nova aba)</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+    <script src="js/golpe-ou-verdade.js"></script>
+
+    <!-- JavaScript exclusivo da página -->
+
+
+</body>
+</html>

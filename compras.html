@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda segurança digital: como criar senhas fortes, reconhecer golpes, identificar links suspeitos e proteger seus dados pessoais."
+    >
+
+    <title>Compras e dinheiro online | Formando Cidadãos Digitais</title>
+
+    <!-- CSS compartilhado -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- CSS exclusivo desta página -->
+    <link rel="stylesheet" href="css/seguranca.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a href="informatica.html">
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a
+                            href="seguranca.html"
+                           
+                        >
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html" aria-current="page">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="trilha-apresentacao">
+            <div class="container">
+                <span class="trilha-etiqueta">TRILHA EXTRA</span>
+                <h1>🛒 Compras e dinheiro online</h1>
+                <p>Aprenda a comprar pela internet, conferir lojas e pagar com mais segurança.</p>
+            </div>
+        </section>
+
+        <section class="trilha-conteudo">
+            <div class="container">
+
+                <div class="trilha-introducao">
+                    <h2>Comprar pela internet, sem sustos!</h2>
+                    <p>Comprar online é prático, mas também é um dos lugares onde mais acontecem golpes. Alguns cuidados simples evitam prejuízo.</p>
+                    <p>Esta é uma <strong>trilha extra</strong>: ela fica registrada no seu progresso, mas não é necessária para o certificado.</p>
+                </div>
+
+                <!-- AULA 01 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 01</span>
+
+                    <h2>Comprando com segurança</h2>
+
+                    <p>Antes de comprar, vale conferir quem está vendendo. Prefira lojas que você conhece ou que tenham boa reputação.</p>
+                    <ul><li>Digite o endereço do site você mesmo, em vez de clicar em anúncios ou mensagens.</li><li>Pesquise o nome da loja junto com a palavra <em>reclamações</em>.</li><li>Guarde comprovantes, e-mails e prints do anúncio e do pedido.</li></ul>
+                    <p>Se o preço está muito abaixo do normal, desconfie: boa parte dos golpes usa ofertas boas demais para ser verdade.</p>
+                    <div class="atividade">
+                        <h3>✍️ Vamos refletir?</h3>
+<p>Você já viu uma oferta que parecia boa demais? O que você poderia ter conferido antes de comprar?</p>
+                    </div>
+
+                </article>
+
+                <!-- AULA 02 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 02</span>
+
+                    <h2>Como reconhecer lojas e ofertas falsas</h2>
+
+                    <p>Lojas falsas copiam o visual de lojas conhecidas. Alguns sinais ajudam a identificá-las.</p>
+
+                    <figure class="figura-aula">
+                        <img src="img/passos-loja-falsa.svg" alt="Passo a passo animado: Pesquise o nome da loja e reclamações; Confira o endereço do site; Desconfie de preço muito baixo; Veja se há CNPJ e contato; Prefira pagar com cartão virtual" width="600" height="384" loading="lazy">
+                        <figcaption>Conferir uma loja antes de comprar: cada passo acende na sua vez.</figcaption>
+                    </figure>
+
+                    <h3>Sinais de alerta</h3>
+                    <ul><li>Preço muito abaixo de todas as outras lojas.</li><li>Só aceita Pix ou transferência, sem outra opção.</li><li>Não mostra CNPJ, endereço ou formas de contato.</li><li>Endereço do site parecido com o de uma loja conhecida, mas com letras diferentes.</li><li>Perfil nas redes sociais recém-criado ou com poucos comentários.</li></ul>
+                    <div class="atividade">
+                        <h3>✍️ O que fazer nessa situação?</h3>
+<p>Um site vende um celular por metade do preço e só aceita Pix.</p><ol><li>Não pague.</li><li>Pesquise o nome da loja e reclamações.</li><li>Procure CNPJ e canais de contato.</li><li>Na dúvida, compre em uma loja conhecida.</li></ol>
+                    </div>
+
+                </article>
+
+                <!-- AULA 03 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 03</span>
+
+                    <h2>Boleto, cartão e Pix</h2>
+
+                    <p>Cada forma de pagamento pede cuidados diferentes.</p>
+                    <ul><li><strong>Boleto:</strong> confira o nome do beneficiário (a empresa) e o valor antes de pagar. Boletos falsos mudam o destinatário.</li><li><strong>Cartão virtual:</strong> muitos bancos geram, no aplicativo, um número temporário para compras online. Se vazar, o prejuízo é menor.</li><li><strong>Pix:</strong> o dinheiro sai na hora. Confira o nome do destinatário antes de confirmar.</li><li>Nunca informe a senha do cartão nem códigos recebidos por SMS.</li></ul>
+                    <div class="atividade">
+                        <h3>✍️ Checklist antes de pagar</h3>
+<ul><li>☐ Conferi o nome de quem vai receber.</li><li>☐ Conferi o valor.</li><li>☐ Conheço a loja ou pesquisei sobre ela.</li><li>☐ Guardei o comprovante.</li></ul>
+                    </div>
+
+                </article>
+
+                <!-- AULA 04 -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 04</span>
+
+                    <h2>Direitos do consumidor e o que fazer se der problema</h2>
+
+                    <p>Quem compra pela internet tem direitos. Pelo Código de Defesa do Consumidor, em compras feitas fora da loja física, é possível <strong>desistir em até 7 dias</strong>, contados a partir do recebimento do produto.</p>
+                    <h3>Se tiver problema</h3>
+                    <ul><li>Reclame primeiro à loja e guarde os registros da conversa.</li><li>Se não resolver, registre a reclamação no site <strong>consumidor.gov.br</strong> ou procure o Procon da sua cidade.</li><li>Se foi golpe, avise o banco imediatamente e registre um boletim de ocorrência.</li></ul>
+                    <div class="atividade">
+                        <h3>✍️ Vamos refletir?</h3>
+<p>Se você comprasse algo online e o produto não chegasse, quais registros você teria para provar a compra?</p>
+                    </div>
+
+                </article>
+
+                <section class="quiz" aria-labelledby="titulo-quiz">
+
+                    <h2 id="titulo-quiz">🧠 Vamos revisar o que aprendemos?</h2>
+
+                    <p>Responda às perguntas abaixo e descubra o quanto você aprendeu nesta trilha.</p>
+
+                    <form id="quiz-compras">
+
+                        <fieldset>
+                            <legend>1. Um preço muito abaixo do normal é...</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="a">
+                                Prova de que a oferta é real
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="b">
+                                Um sinal de alerta, e vale conferir a loja
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta1" value="c">
+                                Garantia de qualidade
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>2. O que conferir antes de pagar um boleto?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="a">
+                                Apenas a cor do boleto
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="b">
+                                Só a data de hoje
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta2" value="c">
+                                O nome do beneficiário e o valor
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>3. Em compras feitas pela internet, em quanto tempo é possível desistir, após receber o produto?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="a">
+                                Em até 7 dias
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="b">
+                                Em até 1 ano
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta3" value="c">
+                                Não é possível desistir
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>4. Para que serve o cartão virtual?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="a">
+                                Para dobrar o limite do cartão
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="b">
+                                Para gerar um número temporário para compras online
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="c">
+                                Para não precisar pagar a fatura
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>5. Uma loja só aceita Pix, não tem CNPJ nem contato e vende muito barato. O que fazer?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="a">
+                                Pagar para não perder a oferta
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="b">
+                                Enviar fotos dos seus documentos
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="c">
+                                Não pagar e pesquisar reclamações sobre a loja
+                            </label>
+                        </fieldset>
+
+                        <button type="submit" class="botao">Conferir respostas</button>
+
+                        <button type="button" id="quiz-limpar" class="botao-card">Limpar e responder de novo</button>
+
+                    </form>
+
+                    <div id="resultado-quiz" class="quiz-resultado" role="status" aria-live="polite"></div>
+
+                </section>
+
+                <div class="trilha-navegacao">
+                    <h2>Parabéns por concluir esta trilha extra! 🎉</h2>
+                    <p>Continue praticando e compartilhe o que aprendeu com quem precisa.</p>
+                    <a href="celular.html" class="botao botao-secundario">← Trilha anterior</a>
+                    <a href="index.html" class="botao">Voltar ao início</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo desta página -->
+    <script src="js/compras.js"></script>
+
+</body>
+</html>

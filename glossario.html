@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda informática básica de forma simples: conheça o computador, o teclado, o mouse e seus primeiros passos."
+    >
+
+    <title>Glossário | Formando Cidadãos Digitais</title>
+
+    <!-- Estilos compartilhados -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- Estilos exclusivos da página -->
+    <link rel="stylesheet" href="css/praticas.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a
+                            href="informatica.html"
+                        >
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a href="seguranca.html">
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html" aria-current="page">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main class="praticas">
+        <div class="container">
+            <h1>Glossário</h1>
+            <p>Palavras do mundo digital explicadas de forma simples.</p>
+            <label for="busca-termo"><strong>Procurar um termo:</strong></label>
+            <input id="busca-termo" class="glossario-busca" type="search" placeholder="Digite, por exemplo, senha">
+            <p id="busca-aviso" role="status"></p>
+            <dl id="lista-glossario"><div class="termo"><dt>Aba</dt><dd>Cada “página” aberta dentro do navegador. Você pode ter várias abas ao mesmo tempo.</dd></div><div class="termo"><dt>Anexo</dt><dd>Arquivo (foto, documento) enviado junto com um e-mail ou mensagem.</dd></div><div class="termo"><dt>Antivírus</dt><dd>Programa que ajuda a proteger o computador contra vírus e arquivos perigosos.</dd></div><div class="termo"><dt>Aplicativo (app)</dt><dd>Programa que você instala no celular ou no computador, como o WhatsApp.</dd></div><div class="termo"><dt>Arquivo</dt><dd>Qualquer documento, foto, música ou vídeo guardado no aparelho.</dd></div><div class="termo"><dt>Atualização</dt><dd>Versão nova de um programa ou do sistema, que corrige falhas e melhora a segurança.</dd></div><div class="termo"><dt>Área de trabalho</dt><dd>A tela inicial do computador, onde ficam os ícones.</dd></div><div class="termo"><dt>Backup</dt><dd>Cópia de segurança dos seus arquivos, para não perdê-los se algo der errado.</dd></div><div class="termo"><dt>Chave Pix</dt><dd>“Apelido” usado para receber Pix: CPF, telefone, e-mail ou uma chave aleatória.</dd></div><div class="termo"><dt>Conta gov.br</dt><dd>Cadastro único, ligado ao seu CPF, para usar serviços do governo na internet.</dd></div><div class="termo"><dt>Download</dt><dd>Baixar um arquivo da internet para o seu aparelho.</dd></div><div class="termo"><dt>E-mail</dt><dd>Correio eletrônico: mensagens enviadas pela internet para um endereço, como nome@exemplo.com.</dd></div><div class="termo"><dt>Fake news (notícia falsa)</dt><dd>Informação falsa que parece verdadeira e se espalha pela internet.</dd></div><div class="termo"><dt>Gerenciador de senhas</dt><dd>Programa que guarda suas senhas com segurança e as preenche para você.</dd></div><div class="termo"><dt>Golpe (phishing)</dt><dd>Tentativa de enganar você, por mensagem, ligação ou site falso, para roubar dados ou dinheiro.</dd></div><div class="termo"><dt>Ícone</dt><dd>Pequeno desenho que representa um programa, arquivo ou pasta.</dd></div><div class="termo"><dt>Link</dt><dd>Endereço clicável que leva a outra página ou site.</dd></div><div class="termo"><dt>Login</dt><dd>Entrar em uma conta informando usuário e senha.</dd></div><div class="termo"><dt>Navegador</dt><dd>Programa usado para acessar sites, como Chrome, Edge ou Firefox.</dd></div><div class="termo"><dt>Nuvem</dt><dd>Espaço na internet onde você guarda arquivos para acessar de qualquer lugar.</dd></div><div class="termo"><dt>Pasta</dt><dd>“Gaveta” que organiza arquivos no computador.</dd></div><div class="termo"><dt>Perfil</dt><dd>Sua página ou identificação em um aplicativo ou rede social.</dd></div><div class="termo"><dt>QR Code</dt><dd>Quadradinho com desenhos que o celular lê com a câmera para abrir um link ou pagar.</dd></div><div class="termo"><dt>Senha</dt><dd>Palavra secreta que prova que a conta é sua. Não compartilhe.</dd></div><div class="termo"><dt>Senha forte</dt><dd>Senha longa e difícil de adivinhar, com letras, números e símbolos.</dd></div><div class="termo"><dt>Site</dt><dd>Conjunto de páginas na internet, como o site de um banco.</dd></div><div class="termo"><dt>Spam</dt><dd>E-mail ou mensagem indesejada, em geral propaganda ou golpe, enviada para muita gente.</dd></div><div class="termo"><dt>Token / código de verificação</dt><dd>Número temporário usado para confirmar que é você. Nunca passe a ninguém.</dd></div><div class="termo"><dt>Verificação em duas etapas</dt><dd>Proteção extra: além da senha, você confirma com um código enviado ao celular.</dd></div><div class="termo"><dt>Videochamada</dt><dd>Conversa com imagem e voz pela internet, como no WhatsApp ou no Google Meet.</dd></div><div class="termo"><dt>Wi-Fi</dt><dd>Internet sem fio, que conecta celulares e computadores sem cabo.</dd></div></dl>
+        </div>
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo da página -->
+    <script src="js/glossario.js"></script>
+
+</body>
+</html>

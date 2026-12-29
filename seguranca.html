@@ -1,0 +1,1126 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda segurança digital: como criar senhas fortes, reconhecer golpes, identificar links suspeitos e proteger seus dados pessoais."
+    >
+
+    <title>Segurança digital | Formando Cidadãos Digitais</title>
+
+    <!-- CSS compartilhado -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- CSS exclusivo desta página -->
+    <link rel="stylesheet" href="css/seguranca.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a href="informatica.html">
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a
+                            href="seguranca.html"
+                            aria-current="page"
+                        >
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =====================================
+             APRESENTAÇÃO DA TRILHA
+        ====================================== -->
+        <section class="trilha-apresentacao">
+            <div class="container">
+
+                <span class="trilha-etiqueta">
+                    TRILHA DE APRENDIZAGEM 03
+                </span>
+
+                <h1>🔒 Segurança digital</h1>
+
+                <p>
+                    Aprenda a proteger suas informações,
+                    reconhecer possíveis golpes
+                    e utilizar a internet com mais segurança.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+             CONTEÚDO EDUCATIVO
+        ====================================== -->
+        <section class="trilha-conteudo">
+            <div class="container">
+
+                <div class="trilha-introducao">
+
+                    <h2>Segurança também faz parte do aprendizado!</h2>
+
+                    <p>
+                        A internet oferece muitas facilidades,
+                        mas também exige alguns cuidados.
+                    </p>
+
+                    <p>
+                        Conhecer os riscos e aprender a reconhecer
+                        situações suspeitas ajuda a proteger
+                        seus dados e evitar golpes.
+                    </p>
+
+                    <p>
+                        Nesta trilha, vamos conhecer atitudes
+                        simples que tornam o uso da tecnologia
+                        mais seguro no dia a dia.
+                    </p>
+
+                </div>
+
+                <!-- =====================================
+                     AULA 01
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 01</span>
+
+                    <h2>O que é segurança digital?</h2>
+
+                    <p>
+                        Segurança digital é o conjunto
+                        de cuidados utilizados para proteger
+                        informações, contas e dispositivos
+                        durante o uso da tecnologia.
+                    </p>
+
+                    <p>
+                        Assim como protegemos nossa casa
+                        e nossos documentos, também precisamos
+                        cuidar das informações que utilizamos
+                        na internet.
+                    </p>
+
+                    <h3>O que devemos proteger?</h3>
+
+                    <div class="conceitos-seguranca">
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >🔑</span>
+
+                            <h3>Senhas</h3>
+
+                            <p>
+                                Protegem o acesso a contas,
+                                aplicativos e serviços.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >🪪</span>
+
+                            <h3>Dados pessoais</h3>
+
+                            <p>
+                                Informações como CPF,
+                                endereço, telefone
+                                e documentos.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >📱</span>
+
+                            <h3>Dispositivos</h3>
+
+                            <p>
+                                Celulares, computadores
+                                e tablets utilizados
+                                no dia a dia.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >💳</span>
+
+                            <h3>Informações financeiras</h3>
+
+                            <p>
+                                Dados bancários, cartões
+                                e informações de pagamento.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="dica">
+                        <strong>💡 Lembre-se</strong>
+
+                        <p>
+                            Ter cuidado na internet não significa
+                            deixar de utilizá-la. Significa
+                            aprender a reconhecer riscos
+                            e tomar decisões com mais confiança.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 02
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 02</span>
+
+                    <h2>Como criar senhas mais seguras?</h2>
+
+                    <p>
+                        As senhas ajudam a impedir
+                        que outras pessoas acessem
+                        suas contas sem autorização.
+                    </p>
+
+                    <p>
+                        Uma boa senha deve ser difícil
+                        de adivinhar e diferente
+                        para cada conta importante.
+                    </p>
+
+                    <h3>Cuidados importantes</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            Prefira senhas longas,
+                            com pelo menos 12 caracteres,
+                            quando o serviço permitir.
+                        </li>
+
+                        <li>
+                            Evite informações fáceis de descobrir,
+                            como nome, aniversário e telefone.
+                        </li>
+
+                        <li>
+                            Não utilize a mesma senha
+                            em todas as contas.
+                        </li>
+
+                        <li>
+                            Não compartilhe suas senhas
+                            com desconhecidos.
+                        </li>
+
+                        <li>
+                            Quando possível, ative a
+                            <strong>verificação em duas etapas</strong>,
+                            que acrescenta uma proteção extra.
+                        </li>
+
+                        <li>
+                            Considere utilizar um gerenciador
+                            de senhas confiável para guardar
+                            senhas diferentes com segurança.
+                        </li>
+                    </ul>
+
+                    <div class="alerta">
+                        <strong>
+                            ⚠️ Nunca compartilhe códigos de acesso
+                        </strong>
+
+                        <p>
+                            Códigos recebidos por SMS,
+                            aplicativos ou e-mail podem
+                            permitir o acesso às suas contas.
+                            Não informe esses códigos
+                            a alguém que entrou em contato
+                            pedindo uma confirmação inesperada.
+                        </p>
+                    </div>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Vamos praticar?</h3>
+
+                        <p>
+                            Pense em uma frase longa
+                            e fácil de lembrar,
+                            mas difícil de adivinhar.
+                        </p>
+
+                        <p>
+                            Por exemplo, você pode imaginar
+                            uma combinação de palavras
+                            que não tenha relação direta
+                            com seus dados pessoais.
+                        </p>
+
+                        <p>
+                            <strong>
+                                Atenção: use apenas uma senha fictícia
+                                nesta atividade. Nunca digite
+                                uma senha que você utiliza de verdade.
+                            </strong>
+                        </p>
+
+                        <form
+                            id="formulario-senha"
+                            class="pratica-senha"
+                        >
+
+                            <label for="senha-exemplo">
+                                Digite uma senha fictícia:
+                            </label>
+
+                            <input
+                                type="text"
+                                id="senha-exemplo"
+                                name="senha-exemplo"
+                                placeholder="Crie um exemplo de senha"
+                                maxlength="100"
+                                autocomplete="off"
+                                spellcheck="false"
+                                required
+                            >
+
+                            <button
+                                type="submit"
+                                class="botao"
+                            >
+                                Verificar exemplo
+                            </button>
+
+                        </form>
+
+                        <div
+                            id="resultado-senha"
+                            class="resultado-senha"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 03
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 03</span>
+
+                    <h2>Como reconhecer golpes na internet?</h2>
+
+                    <figure class="figura-aula">
+                        <img src="img/golpe-mensagem.svg" alt="Celular com uma mensagem suspeita de prêmio e três dicas para evitar golpes" width="600" height="280" loading="lazy">
+                        <figcaption>Exemplo de mensagem de golpe e como se proteger.</figcaption>
+                    </figure>
+
+
+                    <p>
+                        Golpistas podem enviar mensagens
+                        fingindo ser familiares, empresas,
+                        bancos ou instituições conhecidas.
+                    </p>
+
+                    <p>
+                        Muitas dessas mensagens tentam
+                        provocar medo, pressa ou curiosidade
+                        para convencer a pessoa a agir
+                        sem verificar as informações.
+                    </p>
+
+                    <h3>Sinais de alerta</h3>
+
+                    <div class="sinais-golpe">
+
+                        <div class="sinal">
+                            <h3>⏰ Muita urgência</h3>
+
+                            <p>
+                                Mensagens dizendo que você
+                                precisa pagar ou responder
+                                imediatamente.
+                            </p>
+                        </div>
+
+                        <div class="sinal">
+                            <h3>🎁 Prêmios inesperados</h3>
+
+                            <p>
+                                Promessas de dinheiro,
+                                presentes ou benefícios
+                                que você não solicitou.
+                            </p>
+                        </div>
+
+                        <div class="sinal">
+                            <h3>🔗 Links desconhecidos</h3>
+
+                            <p>
+                                Endereços suspeitos enviados
+                                por mensagens ou e-mails.
+                            </p>
+                        </div>
+
+                        <div class="sinal">
+                            <h3>🔐 Pedido de dados</h3>
+
+                            <p>
+                                Solicitações inesperadas
+                                de senhas, códigos,
+                                documentos ou informações bancárias.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <h3>Exemplo de mensagem suspeita</h3>
+
+                    <div class="mensagem-exemplo">
+
+                        <strong>📩 Mensagem fictícia:</strong>
+
+                        <p>
+                            "ATENÇÃO! Sua conta será bloqueada
+                            em 10 minutos! Clique no link enviado
+                            e informe sua senha para evitar
+                            o bloqueio!"
+                        </p>
+
+                    </div>
+
+                    <p>
+                        Essa mensagem apresenta sinais
+                        de possível golpe: ameaça de bloqueio,
+                        urgência e pedido de senha.
+                    </p>
+
+                    <div class="atividade">
+
+                        <h3>✍️ O que fazer nessa situação?</h3>
+
+                        <ol>
+                            <li>
+                                Não clique no link da mensagem.
+                            </li>
+
+                            <li>
+                                Não informe sua senha
+                                nem códigos de confirmação.
+                            </li>
+
+                            <li>
+                                Entre no aplicativo oficial
+                                ou utilize um canal de atendimento
+                                que você já conhece.
+                            </li>
+
+                            <li>
+                                Confirme se existe realmente
+                                algum problema com sua conta.
+                            </li>
+                        </ol>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 04
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 04</span>
+
+                    <h2>Cuidados com mensagens e WhatsApp</h2>
+
+                    <p>
+                        Aplicativos de mensagens facilitam
+                        a comunicação, mas também podem
+                        ser utilizados por golpistas.
+                    </p>
+
+                    <h3>Golpe do número novo</h3>
+
+                    <p>
+                        Uma pessoa pode enviar uma mensagem
+                        dizendo ser um familiar que trocou
+                        de número e precisa de dinheiro.
+                    </p>
+
+                    <div class="mensagem-exemplo">
+
+                        <strong>📱 Mensagem fictícia:</strong>
+
+                        <p>
+                            "Oi, mãe! Troquei de celular
+                            e este é meu número novo.
+                            Preciso pagar uma conta urgente.
+                            Você consegue fazer um Pix
+                            para mim agora?"
+                        </p>
+
+                    </div>
+
+                    <h3>Como agir?</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Não faça pagamentos imediatamente.
+                        </li>
+
+                        <li>
+                            Ligue para o familiar utilizando
+                            o número que você já conhece.
+                        </li>
+
+                        <li>
+                            Confirme a situação por outro
+                            meio de comunicação confiável.
+                        </li>
+
+                        <li>
+                            Não compartilhe códigos
+                            recebidos por SMS ou WhatsApp.
+                        </li>
+
+                        <li>
+                            Se identificar uma tentativa
+                            de golpe, utilize as opções
+                            de bloquear e denunciar
+                            o contato no aplicativo.
+                        </li>
+                    </ol>
+
+                    <div class="dica">
+                        <strong>💡 Uma regra simples</strong>
+
+                        <p>
+                            Antes de enviar dinheiro,
+                            confirme quem está pedindo.
+                            A foto e o nome exibidos
+                            no aplicativo não comprovam,
+                            sozinhos, a identidade da pessoa.
+                        </p>
+                    </div>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Vamos refletir?</h3>
+
+                        <p>
+                            Imagine que você recebeu
+                            uma mensagem pedindo um Pix urgente,
+                            supostamente enviada por um familiar.
+                        </p>
+
+                        <p>
+                            <strong>
+                                Qual seria sua primeira atitude?
+                            </strong>
+                        </p>
+
+                        <p>
+                            A atitude mais segura é confirmar
+                            o pedido diretamente com o familiar,
+                            utilizando um contato conhecido,
+                            antes de realizar qualquer pagamento.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 05
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 05</span>
+
+                    <h2>Como proteger seus dados pessoais?</h2>
+
+                    <p>
+                        Dados pessoais são informações
+                        que podem identificar você,
+                        como nome, CPF, endereço,
+                        telefone e documentos.
+                    </p>
+
+                    <p>
+                        É importante ter atenção
+                        antes de compartilhar essas
+                        informações na internet.
+                    </p>
+
+                    <h3>Cuidados no dia a dia</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            Evite divulgar documentos
+                            e informações pessoais
+                            em redes sociais.
+                        </li>
+
+                        <li>
+                            Não envie fotos de documentos
+                            para contatos desconhecidos.
+                        </li>
+
+                        <li>
+                            Verifique se o site ou aplicativo
+                            é realmente o serviço
+                            que você pretende utilizar.
+                        </li>
+
+                        <li>
+                            Mantenha o celular e o computador
+                            atualizados.
+                        </li>
+
+                        <li>
+                            Utilize bloqueio de tela
+                            com senha, PIN ou biometria,
+                            quando disponível.
+                        </li>
+
+                        <li>
+                            Em computadores compartilhados,
+                            saia das suas contas
+                            ao terminar de utilizá-las.
+                        </li>
+                    </ul>
+
+                    <h3>E se você suspeitar de um golpe?</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Interrompa o contato
+                            com a pessoa suspeita.
+                        </li>
+
+                        <li>
+                            Se informou uma senha,
+                            altere-a pelo aplicativo
+                            ou site oficial.
+                        </li>
+
+                        <li>
+                            Se houve movimentação financeira,
+                            entre em contato imediatamente
+                            com o banco pelos canais oficiais.
+                        </li>
+
+                        <li>
+                            Guarde mensagens e comprovantes
+                            que possam ajudar a registrar
+                            o ocorrido.
+                        </li>
+
+                        <li>
+                            Considere registrar a ocorrência
+                            junto às autoridades competentes.
+                        </li>
+                    </ol>
+
+                    <div class="alerta">
+                        <strong>⚠️ Atenção</strong>
+
+                        <p>
+                            Nunca informe senhas,
+                            códigos de verificação
+                            ou dados bancários
+                            a alguém que entrou
+                            em contato inesperadamente,
+                            mesmo que a pessoa afirme
+                            representar uma instituição conhecida.
+                        </p>
+                    </div>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Checklist de segurança</h3>
+
+                        <p>
+                            Reflita sobre estes cuidados:
+                        </p>
+
+                        <ul>
+                            <li>
+                                Uso senhas diferentes
+                                nas minhas contas importantes?
+                            </li>
+
+                            <li>
+                                Confirmo pedidos de dinheiro
+                                antes de realizar pagamentos?
+                            </li>
+
+                            <li>
+                                Evito clicar em links suspeitos?
+                            </li>
+
+                            <li>
+                                Mantenho meus dispositivos
+                                atualizados?
+                            </li>
+
+                            <li>
+                                Sei procurar os canais oficiais
+                                quando recebo mensagens estranhas?
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     QUESTIONÁRIO INTERATIVO
+                ====================================== -->
+                <section
+                    class="quiz"
+                    aria-labelledby="titulo-quiz"
+                >
+
+                    <h2 id="titulo-quiz">
+                        🧠 Vamos revisar o que aprendemos?
+                    </h2>
+
+                    <p>
+                        Responda às perguntas abaixo
+                        e descubra o quanto você aprendeu
+                        sobre segurança digital.
+                    </p>
+
+                    <form id="quiz-seguranca">
+
+                        <fieldset>
+                            <legend>
+                                1. Qual atitude ajuda
+                                a proteger suas contas?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="a"
+                                >
+                                Compartilhar senhas
+                                com desconhecidos
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="b"
+                                >
+                                Utilizar senhas longas
+                                e diferentes para cada conta
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="c"
+                                >
+                                Utilizar a data de nascimento
+                                como senha de todas as contas
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                2. Você recebe uma mensagem
+                                de um familiar pedindo
+                                um Pix urgente de um número novo.
+                                O que deve fazer?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="a"
+                                >
+                                Confirmar o pedido por meio
+                                de um contato conhecido
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="b"
+                                >
+                                Enviar o dinheiro imediatamente
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="c"
+                                >
+                                Informar seus dados bancários
+                                para a pessoa
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                3. O que fazer ao receber
+                                um link suspeito pedindo sua senha?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="a"
+                                >
+                                Clicar no link e informar a senha
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="b"
+                                >
+                                Encaminhar o link
+                                para todos os contatos
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="c"
+                                >
+                                Não clicar e verificar
+                                a situação pelos canais oficiais
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>4. Qual destes é um sinal de alerta de golpe?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="a">
+                                Mensagem do seu banco sem links, avisando para conferir o aplicativo
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="b">
+                                Mensagem com muita urgência, pedindo senha ou dados pessoais
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="c">
+                                Um e-mail de um colega que você já conhece, sobre uma reunião
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>5. Um site diz que você ganhou um prêmio e pede seus dados bancários para entregá-lo. O que fazer?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="a">
+                                Informar os dados rapidamente
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="b">
+                                Pedir que um amigo informe os dados dele
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="c">
+                                Não informar nada, pois prêmios inesperados com pedido de dados são golpe
+                            </label>
+                        </fieldset>
+
+                        <button
+                            type="submit"
+                            class="botao"
+                        >
+                            Conferir respostas
+                        </button>
+
+                        <button
+                            type="button"
+                            id="quiz-limpar"
+                            class="botao-card"
+                        >
+                            Limpar e responder de novo
+                        </button>
+
+                    </form>
+
+                    <div
+                        id="resultado-quiz"
+                        class="quiz-resultado"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+                </section>
+
+                <!-- =====================================
+                     FINAL DA TRILHA
+                ====================================== -->
+                <div class="trilha-navegacao">
+
+                    <h2>
+                        Parabéns por concluir esta trilha! 🎉
+                    </h2>
+
+                    <p>
+                        Agora você conhece cuidados importantes
+                        para utilizar a tecnologia
+                        com mais segurança e confiança.
+                    </p>
+
+                    <a
+                        href="internet.html"
+                        class="botao botao-secundario"
+                    >
+                        ← Trilha anterior
+                    </a>
+
+                    <a
+                        href="index.html"
+                        class="botao"
+                    >
+                        Voltar ao início
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="avaliacao" aria-labelledby="titulo-avaliacao">
+            <div class="container">
+                <h2 id="titulo-avaliacao">Sua opinião ajuda!</h2>
+                <p class="av-texto">Responda a uma pesquisa rápida (aproximadamente 5 a 8 minutos, sem nome e sem dados pessoais) e ajude a melhorar o projeto.</p>
+                <p class="av-botao">
+                    <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdXH-cDKJn4f_tKA3FfTSvhtnREY5Pu-tSUncniz98JDkH5ag/viewform" target="_blank" rel="noopener noreferrer">Avaliar o projeto (abre em nova aba)</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo desta página -->
+    <script src="js/seguranca.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1023 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a navegar na internet de forma simples: conheça os navegadores, acesse sites, faça pesquisas e utilize a internet com confiança."
+    >
+
+    <title>Navegação na internet | Formando Cidadãos Digitais</title>
+
+    <!-- Estilos compartilhados -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- Estilos exclusivos desta trilha -->
+    <link rel="stylesheet" href="css/internet.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a href="informatica.html">
+                            Informática básica
+                        </a>
+
+                        <a
+                            href="internet.html"
+                            aria-current="page"
+                        >
+                            Navegação na internet
+                        </a>
+
+                        <a href="seguranca.html">
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Ferramentas de acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =====================================
+             APRESENTAÇÃO DA TRILHA
+        ====================================== -->
+        <section class="trilha-apresentacao">
+            <div class="container">
+
+                <span class="trilha-etiqueta">
+                    TRILHA DE APRENDIZAGEM 02
+                </span>
+
+                <h1>🌐 Navegação na internet</h1>
+
+                <p>
+                    Descubra como acessar sites, encontrar
+                    informações e explorar a internet
+                    de forma simples e consciente.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+             CONTEÚDO EDUCATIVO
+        ====================================== -->
+        <section class="trilha-conteudo">
+            <div class="container">
+
+                <div class="trilha-introducao">
+
+                    <h2>Vamos descobrir o mundo da internet?</h2>
+
+                    <p>
+                        A internet permite que pessoas
+                        compartilhem informações e se comuniquem,
+                        mesmo estando em lugares diferentes.
+                    </p>
+
+                    <p>
+                        Com ela, você pode conversar com familiares,
+                        consultar notícias, estudar, assistir
+                        a vídeos e acessar diversos serviços.
+                    </p>
+
+                    <p>
+                        Nesta trilha, vamos aprender a navegar
+                        com calma, um passo de cada vez.
+                    </p>
+
+                </div>
+
+                <!-- =====================================
+                     AULA 01
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 01</span>
+
+                    <h2>O que é a internet?</h2>
+
+                    <p>
+                        A internet é uma grande rede que conecta
+                        computadores, celulares e outros
+                        dispositivos ao redor do mundo.
+                    </p>
+
+                    <p>
+                        Por meio dessa conexão, podemos acessar
+                        informações e utilizar serviços digitais.
+                    </p>
+
+                    <h3>O que podemos fazer na internet?</h3>
+
+                    <div class="conceitos-internet">
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >💬</span>
+
+                            <h3>Conversar</h3>
+
+                            <p>
+                                Enviar mensagens e realizar
+                                chamadas de vídeo com familiares
+                                e amigos.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >🔎</span>
+
+                            <h3>Pesquisar</h3>
+
+                            <p>
+                                Procurar receitas, notícias,
+                                endereços e outras informações.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >📚</span>
+
+                            <h3>Aprender</h3>
+
+                            <p>
+                                Assistir a aulas, ler materiais
+                                educativos e descobrir
+                                novos assuntos.
+                            </p>
+                        </div>
+
+                        <div class="conceito">
+                            <span
+                                class="conceito-icone"
+                                aria-hidden="true"
+                            >🏠</span>
+
+                            <h3>Acessar serviços</h3>
+
+                            <p>
+                                Consultar informações sobre
+                                serviços públicos e realizar
+                                algumas tarefas sem sair de casa.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="dica">
+                        <strong>💡 Você sabia?</strong>
+
+                        <p>
+                            A internet pode funcionar por meio
+                            de uma conexão Wi-Fi ou de dados móveis,
+                            dependendo do dispositivo e do serviço
+                            contratado.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 02
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 02</span>
+
+                    <h2>O que é um navegador?</h2>
+
+                    <p>
+                        O navegador é um programa utilizado
+                        para acessar páginas e sites na internet.
+                    </p>
+
+                    <p>
+                        Alguns exemplos conhecidos são:
+                    </p>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            <strong>Google Chrome:</strong>
+                            navegador desenvolvido pelo Google.
+                        </li>
+
+                        <li>
+                            <strong>Microsoft Edge:</strong>
+                            navegador desenvolvido pela Microsoft.
+                        </li>
+
+                        <li>
+                            <strong>Mozilla Firefox:</strong>
+                            navegador desenvolvido pela Mozilla.
+                        </li>
+
+                        <li>
+                            <strong>Safari:</strong>
+                            navegador utilizado em dispositivos Apple.
+                        </li>
+                    </ul>
+
+                    <h3>Como abrir um navegador?</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Ligue o computador e aguarde
+                            a área de trabalho aparecer.
+                        </li>
+
+                        <li>
+                            Procure o ícone de um navegador,
+                            como Chrome, Edge ou Firefox.
+                        </li>
+
+                        <li>
+                            Clique no ícone para abrir o programa.
+                        </li>
+
+                        <li>
+                            Aguarde a janela do navegador aparecer.
+                        </li>
+                    </ol>
+
+                    <div class="dica">
+                        <strong>💡 Dica importante</strong>
+
+                        <p>
+                            O navegador é o programa que abre
+                            os sites. Já um buscador, como
+                            o Google ou o Bing, ajuda você
+                            a encontrar informações na internet.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 03
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 03</span>
+
+                    <h2>Como acessar um site?</h2>
+
+                    <p>
+                        Um site é um conjunto de páginas
+                        disponíveis na internet.
+                    </p>
+
+                    <p>
+                        Para visitar um site, você pode digitar
+                        seu endereço na barra de endereços
+                        do navegador.
+                    </p>
+
+                    <h3>Exemplo de endereço</h3>
+
+                    <div class="exemplo-navegador">
+
+                        <div class="exemplo-navegador-topo">
+                            <span>
+                                🔒 https://www.gov.br
+                            </span>
+                        </div>
+
+                        <div class="exemplo-navegador-corpo">
+
+                            <h3>Exemplo de um site</h3>
+
+                            <p>
+                                O endereço acima leva ao portal
+                                oficial do Governo Federal.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <h3>Passo a passo</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Abra o navegador.
+                        </li>
+
+                        <li>
+                            Clique na barra de endereços,
+                            localizada geralmente na parte
+                            superior da janela.
+                        </li>
+
+                        <li>
+                            Digite o endereço do site
+                            que deseja visitar.
+                        </li>
+
+                        <li>
+                            Pressione a tecla
+                            <strong>Enter</strong>.
+                        </li>
+
+                        <li>
+                            Aguarde o carregamento da página.
+                        </li>
+                    </ol>
+
+                    <div class="alerta">
+                        <strong>⚠️ Atenção aos endereços</strong>
+
+                        <p>
+                            Confira se o endereço está escrito
+                            corretamente. Sites falsos podem
+                            utilizar nomes muito parecidos
+                            com os de páginas conhecidas.
+                            O cadeado ou o HTTPS, sozinho,
+                            não garante que um site seja confiável.
+                        </p>
+                    </div>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Vamos praticar?</h3>
+
+                        <ol>
+                            <li>
+                                Abra uma nova aba no navegador.
+                            </li>
+
+                            <li>
+                                Digite o endereço
+                                <strong>www.gov.br</strong>.
+                            </li>
+
+                            <li>
+                                Pressione Enter.
+                            </li>
+
+                            <li>
+                                Observe os menus e as informações
+                                disponíveis na página.
+                            </li>
+                        </ol>
+
+                        <p>
+                            Não é necessário preencher formulários
+                            nem informar dados pessoais
+                            nesta atividade.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 04
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 04</span>
+
+                    <h2>Como pesquisar informações?</h2>
+
+                    <p>
+                        Os buscadores ajudam a encontrar
+                        informações sobre diferentes assuntos.
+                    </p>
+
+                    <p>
+                        Um dos buscadores mais conhecidos
+                        é o Google, mas existem outras opções,
+                        como o Bing e o DuckDuckGo.
+                    </p>
+
+                    <h3>Passo a passo para pesquisar</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Abra o navegador.
+                        </li>
+
+                        <li>
+                            Acesse um buscador ou utilize
+                            a barra de pesquisa do navegador.
+                        </li>
+
+                        <li>
+                            Digite o assunto que deseja pesquisar.
+                        </li>
+
+                        <li>
+                            Pressione Enter.
+                        </li>
+
+                        <li>
+                            Observe os resultados e escolha
+                            uma página adequada.
+                        </li>
+                    </ol>
+
+                    <h3>Exemplos de pesquisas</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>Receita de bolo simples</li>
+                        <li>Como cuidar de plantas</li>
+                        <li>Previsão do tempo na minha cidade</li>
+                        <li>Como utilizar o teclado do computador</li>
+                    </ul>
+
+                    <div class="atividade">
+
+                        <h3>🔎 Experimente fazer uma pesquisa!</h3>
+
+                        <p>
+                            Digite um assunto no campo abaixo.
+                            Ao clicar no botão, uma nova aba
+                            será aberta com os resultados
+                            da pesquisa no Google.
+                        </p>
+
+                        <form
+                            id="formulario-pesquisa"
+                            action="https://www.google.com/search"
+                            method="get"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="pratica-pesquisa"
+                        >
+
+                            <label for="assunto-pesquisa">
+                                O que você gostaria de pesquisar?
+                            </label>
+
+                            <input
+                                type="text"
+                                id="assunto-pesquisa"
+                                name="q"
+                                placeholder="Exemplo: como cuidar de orquídeas"
+                                maxlength="150"
+                                required
+                            >
+
+                            <button
+                                type="submit"
+                                class="botao"
+                            >
+                                Pesquisar na internet
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="dica">
+                        <strong>💡 Dica para pesquisar melhor</strong>
+
+                        <p>
+                            Tente usar palavras claras
+                            e específicas. Se o resultado
+                            não ajudar, experimente escrever
+                            a pergunta de outra maneira.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 05
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 05</span>
+
+                    <h2>Conhecendo links, abas e botões</h2>
+
+                    <p>
+                        Durante a navegação, você encontrará
+                        diferentes elementos que ajudam
+                        a utilizar os sites.
+                    </p>
+
+                    <h3>O que é um link?</h3>
+
+                    <p>
+                        Um link é um elemento que pode levar
+                        a outra página, arquivo ou parte
+                        de um site.
+                    </p>
+
+                    <p>
+                        Ele pode aparecer como um texto,
+                        uma imagem ou um botão.
+                    </p>
+
+                    <h3>O que é uma aba?</h3>
+
+                    <p>
+                        Uma aba permite manter uma página
+                        aberta enquanto você acessa outra.
+                        Assim, é possível consultar diferentes
+                        sites na mesma janela do navegador.
+                    </p>
+
+                    <h3>Botões importantes do navegador</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            <strong>← Voltar:</strong>
+                            retorna à página anterior.
+                        </li>
+
+                        <li>
+                            <strong>→ Avançar:</strong>
+                            volta a uma página que você
+                            acessou anteriormente, quando disponível.
+                        </li>
+
+                        <li>
+                            <strong>⟳ Atualizar:</strong>
+                            carrega novamente a página atual.
+                        </li>
+
+                        <li>
+                            <strong>+ Nova aba:</strong>
+                            abre outra aba para navegar.
+                        </li>
+
+                        <li>
+                            <strong>× Fechar aba:</strong>
+                            fecha a aba selecionada.
+                        </li>
+                    </ul>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Atividade prática</h3>
+
+                        <ol>
+                            <li>
+                                Abra uma nova aba no navegador.
+                            </li>
+
+                            <li>
+                                Acesse um site conhecido.
+                            </li>
+
+                            <li>
+                                Utilize o botão Voltar.
+                            </li>
+
+                            <li>
+                                Experimente o botão Avançar,
+                                se estiver disponível.
+                            </li>
+
+                            <li>
+                                Volte para esta página
+                                e continue seus estudos.
+                            </li>
+                        </ol>
+
+                    </div>
+
+                    <div class="alerta">
+                        <strong>🔐 Navegue com atenção</strong>
+
+                        <p>
+                            Evite clicar em anúncios
+                            ou mensagens que prometem prêmios
+                            inesperados. Antes de informar
+                            senhas ou dados pessoais,
+                            confirme se o site é legítimo.
+                            Vamos aprofundar esse assunto
+                            na próxima trilha!
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     QUESTIONÁRIO
+                ====================================== -->
+                <section
+                    class="quiz"
+                    aria-labelledby="titulo-quiz"
+                >
+
+                    <h2 id="titulo-quiz">
+                        🧠 Vamos revisar o que aprendemos?
+                    </h2>
+
+                    <p>
+                        Responda às três perguntas abaixo.
+                        Se errar alguma, não tem problema:
+                        aprender também é praticar!
+                    </p>
+
+                    <form id="quiz-internet">
+
+                        <fieldset>
+                            <legend>
+                                1. Para que serve um navegador?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="a"
+                                >
+                                Para acessar sites e páginas
+                                na internet
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="b"
+                                >
+                                Apenas para escrever documentos
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="c"
+                                >
+                                Apenas para desligar o computador
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                2. O que devemos fazer para
+                                acessar um site pelo endereço?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="a"
+                                >
+                                Desligar o computador
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="b"
+                                >
+                                Digitar o endereço na barra
+                                do navegador e pressionar Enter
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="c"
+                                >
+                                Apertar qualquer tecla
+                                várias vezes
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                3. Qual atitude é mais segura
+                                durante a navegação?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="a"
+                                >
+                                Clicar em qualquer anúncio
+                                que apareça
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="b"
+                                >
+                                Informar senhas em qualquer página
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="c"
+                                >
+                                Conferir o endereço e verificar
+                                se o site é confiável
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>4. O que é um link?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="a">
+                                Um programa para baixar fotos
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="b">
+                                Um elemento que pode levar a outra página, arquivo ou parte de um site
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="c">
+                                Um tipo de senha
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>5. Para que serve uma aba do navegador?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="a">
+                                Manter uma página aberta enquanto você acessa outra
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="b">
+                                Apagar o histórico da internet
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="c">
+                                Desligar o computador
+                            </label>
+                        </fieldset>
+
+                        <button
+                            type="submit"
+                            class="botao"
+                        >
+                            Conferir respostas
+                        </button>
+
+                        <button
+                            type="button"
+                            id="quiz-limpar"
+                            class="botao-card"
+                        >
+                            Limpar e responder de novo
+                        </button>
+
+                    </form>
+
+                    <div
+                        id="resultado-quiz"
+                        class="quiz-resultado"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+                </section>
+
+                <!-- =====================================
+                     NAVEGAÇÃO ENTRE TRILHAS
+                ====================================== -->
+                <div class="trilha-navegacao">
+
+                    <h2>Você está avançando! 🎉</h2>
+
+                    <p>
+                        Agora que já conhece os primeiros
+                        passos na internet, que tal aprender
+                        a proteger suas informações?
+                    </p>
+
+                    <a
+                        href="informatica.html"
+                        class="botao botao-secundario"
+                    >
+                        ← Trilha anterior
+                    </a>
+
+                    <a
+                        href="seguranca.html"
+                        class="botao"
+                    >
+                        Próxima trilha: Segurança →
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="avaliacao" aria-labelledby="titulo-avaliacao">
+            <div class="container">
+                <h2 id="titulo-avaliacao">Sua opinião ajuda!</h2>
+                <p class="av-texto">Responda a uma pesquisa rápida (aproximadamente 5 a 8 minutos, sem nome e sem dados pessoais) e ajude a melhorar o projeto.</p>
+                <p class="av-botao">
+                    <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdXH-cDKJn4f_tKA3FfTSvhtnREY5Pu-tSUncniz98JDkH5ag/viewform" target="_blank" rel="noopener noreferrer">Avaliar o projeto (abre em nova aba)</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo desta página -->
+    <script src="js/internet.js"></script>
+
+</body>
+</html>

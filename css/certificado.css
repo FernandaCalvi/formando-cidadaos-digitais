@@ -1,0 +1,18 @@
+/* Página do certificado */
+.certificado-pagina { padding: 2.5rem 0; }
+.cert-aviso { max-width: 640px; margin: 0 auto; text-align: center; }
+.cert-aviso ul { list-style: none; padding: 0; text-align: left; display: inline-block; }
+.cert-aviso li { margin: .5rem 0; }
+.certificado { max-width: 820px; margin: 1.5rem auto; padding: 3rem 2rem; text-align: center;
+  background: #fff; color: #12306b; border: 10px double #1f5fbf; border-radius: 6px; }
+.certificado h2 { font-size: 2rem; margin: 0 0 1.5rem; color: #1f5fbf; }
+.certificado .cert-nome { display: block; margin: .75rem 0; font-size: 2rem; border-bottom: 2px solid #1f5fbf; padding-bottom: .5rem; }
+.certificado .cert-obs { margin-top: 2rem; font-size: .9rem; opacity: .8; }
+.cert-acoes { text-align: center; margin-top: 1rem; }
+@media print {
+  .cabecalho, .rodape, .acessibilidade, .cert-acoes, .avaliacao, .auth-modal, .botao-menu { display: none !important; }
+  body { background: #fff !important; }
+  .certificado { margin: 0 auto; box-shadow: none; }
+}
+
+.certificado .cert-selo { display: inline-block; margin-bottom: 1rem; padding: .3rem .9rem; border: 2px solid #c0392b; color: #c0392b; font-weight: 700; letter-spacing: .08em; border-radius: 4px; }

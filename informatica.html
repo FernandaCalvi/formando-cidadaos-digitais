@@ -1,0 +1,934 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda informática básica de forma simples: conheça o computador, o teclado, o mouse e seus primeiros passos."
+    >
+
+    <title>Informática básica | Formando Cidadãos Digitais</title>
+
+    <!-- Estilos compartilhados -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <!-- Estilos exclusivos da página -->
+    <link rel="stylesheet" href="css/informatica.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Formando Cidadãos Digitais
+            </a>
+
+            <button
+                class="botao-menu"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+
+            <nav
+                id="menu-principal"
+                class="menu"
+                aria-label="Menu principal"
+            >
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <div class="dropdown">
+
+                    <button
+                        class="dropdown-botao"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="submenu-trilhas"
+                    >
+                        Trilhas de Aprendizagem
+
+                        <span
+                            class="dropdown-seta"
+                            aria-hidden="true"
+                        >
+                            ▾
+                        </span>
+                    </button>
+
+                    <div
+                        id="submenu-trilhas"
+                        class="dropdown-conteudo"
+                    >
+                        <a
+                            href="informatica.html"
+                            aria-current="page"
+                        >
+                            Informática básica
+                        </a>
+
+                        <a href="internet.html">
+                            Navegação na internet
+                        </a>
+
+                        <a href="seguranca.html">
+                            Segurança digital
+                        </a>
+
+                        <a href="governo.html">
+                            Serviços digitais do governo (extra)
+                        </a>
+
+                        <a href="celular.html">
+                            Celular no dia a dia (extra)
+                        </a>
+
+                        <a href="compras.html">
+                            Compras e dinheiro online (extra)
+                        </a>
+
+                        <a href="praticas.html">
+                            Na prática: WhatsApp, gov.br, Pix e mais
+                        </a>
+
+                        <a href="glossario.html">
+                            Glossário
+                        </a>
+                    </div>
+
+                </div>
+
+                <a href="sobre.html">
+                    Sobre o Projeto
+                </a>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <div id="auth-area" class="auth-area"></div>
+
+            </nav>
+
+            <!-- Acessibilidade -->
+            <div
+                class="acessibilidade"
+                role="group"
+                aria-label="Ferramentas de acessibilidade"
+            >
+
+                <button
+                    id="diminuir-fonte"
+                    type="button"
+                    aria-label="Diminuir tamanho da fonte"
+                    title="Diminuir fonte"
+                >
+                    A−
+                </button>
+
+                <button
+                    id="aumentar-fonte"
+                    type="button"
+                    aria-label="Aumentar tamanho da fonte"
+                    title="Aumentar fonte"
+                >
+                    A+
+                </button>
+
+                <button
+                    id="alternar-tema"
+                    type="button"
+                    aria-label="Ativar modo escuro"
+                    title="Alternar modo claro e escuro"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =====================================
+             APRESENTAÇÃO DA TRILHA
+        ====================================== -->
+        <section class="trilha-apresentacao">
+            <div class="container">
+
+                <span class="trilha-etiqueta">
+                    TRILHA DE APRENDIZAGEM 01
+                </span>
+
+                <h1>💻 Informática básica</h1>
+
+                <p>
+                    Vamos conhecer o computador e aprender
+                    a utilizá-lo com calma, confiança e segurança.
+                    Não precisa ter experiência para começar!
+                </p>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+             CONTEÚDO EDUCATIVO
+        ====================================== -->
+        <section class="trilha-conteudo">
+            <div class="container">
+
+                <div class="trilha-introducao">
+
+                    <h2>Bem-vindo à sua primeira aula!</h2>
+
+                    <p>
+                        O computador é uma ferramenta que pode
+                        ajudar em muitas atividades do dia a dia:
+                        conversar com familiares, estudar,
+                        escrever textos, acessar serviços
+                        e buscar informações.
+                    </p>
+
+                    <p>
+                        Nesta trilha, você vai aprender
+                        os primeiros passos para utilizar
+                        um computador, mesmo que nunca
+                        tenha usado um antes.
+                    </p>
+
+                </div>
+
+                <!-- =====================================
+                     AULA 01
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 01</span>
+
+                    <h2>O que é um computador?</h2>
+
+                    <p>
+                        O computador é um equipamento eletrônico
+                        que recebe informações, realiza tarefas
+                        e apresenta resultados na tela.
+                    </p>
+
+                    <p>
+                        Ele pode ser utilizado para escrever,
+                        fazer pesquisas, assistir a vídeos,
+                        conversar com outras pessoas e muito mais.
+                    </p>
+
+                    <h3>Conheça as principais partes</h3>
+
+                    <figure class="figura-aula">
+                        <img src="img/partes-do-computador.svg" alt="Desenho do computador com monitor, gabinete, teclado e mouse identificados" width="600" height="280" loading="lazy">
+                        <figcaption>As principais partes de um computador.</figcaption>
+                    </figure>
+
+
+                    <div class="pecas-computador">
+
+                        <div class="peca">
+                            <span
+                                class="peca-icone"
+                                aria-hidden="true"
+                            >🖥️</span>
+
+                            <h3>Monitor</h3>
+
+                            <p>
+                                É a tela onde aparecem textos,
+                                imagens, vídeos e programas.
+                            </p>
+                        </div>
+
+                        <div class="peca">
+                            <span
+                                class="peca-icone"
+                                aria-hidden="true"
+                            >⌨️</span>
+
+                            <h3>Teclado</h3>
+
+                            <p>
+                                É utilizado para digitar letras,
+                                números e outros símbolos.
+                            </p>
+                        </div>
+
+                        <div class="peca">
+                            <span
+                                class="peca-icone"
+                                aria-hidden="true"
+                            >🖱️</span>
+
+                            <h3>Mouse</h3>
+
+                            <p>
+                                Permite movimentar a seta na tela,
+                                selecionar opções e abrir programas.
+                            </p>
+                        </div>
+
+                        <div class="peca">
+                            <span
+                                class="peca-icone"
+                                aria-hidden="true"
+                            >💻</span>
+
+                            <h3>Gabinete ou notebook</h3>
+
+                            <p>
+                                O gabinete abriga componentes
+                                importantes do computador de mesa.
+                                No notebook, muitos componentes
+                                ficam reunidos em um só equipamento.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="dica">
+                        <strong>💡 Você sabia?</strong>
+
+                        <p>
+                            O notebook também é um computador!
+                            A diferença é que ele é portátil
+                            e já possui tela e teclado integrados.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 02
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 02</span>
+
+                    <h2>Como ligar e desligar o computador?</h2>
+
+                    <h3>Para ligar</h3>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Verifique se o computador está
+                            conectado à energia ou possui bateria.
+                        </li>
+
+                        <li>
+                            Procure o botão de ligar,
+                            geralmente identificado pelo
+                            símbolo ⏻.
+                        </li>
+
+                        <li>
+                            Pressione o botão uma vez.
+                        </li>
+
+                        <li>
+                            Aguarde o computador iniciar.
+                            Isso pode levar alguns instantes.
+                        </li>
+
+                        <li>
+                            Se aparecer uma tela de entrada,
+                            informe sua senha, caso exista.
+                        </li>
+                    </ol>
+
+                    <h3>Para desligar com segurança</h3>
+
+                    <p>
+                        Em um computador com Windows,
+                        normalmente você pode:
+                    </p>
+
+                    <ol class="lista-aprendizado">
+                        <li>
+                            Salvar os arquivos que estiver utilizando.
+                        </li>
+
+                        <li>
+                            Clicar no botão Iniciar,
+                            identificado pelo símbolo do Windows.
+                        </li>
+
+                        <li>
+                            Selecionar a opção de energia.
+                        </li>
+
+                        <li>
+                            Clicar em <strong>Desligar</strong>.
+                        </li>
+
+                        <li>
+                            Aguardar o computador terminar
+                            o desligamento.
+                        </li>
+                    </ol>
+
+                    <div class="dica">
+                        <strong>⚠️ Atenção</strong>
+
+                        <p>
+                            Evite retirar o computador da tomada
+                            enquanto ele estiver funcionando.
+                            O desligamento incorreto pode causar
+                            perda de arquivos. Os passos podem
+                            variar conforme o equipamento
+                            e o sistema utilizado.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 03
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 03</span>
+
+                    <h2>Aprendendo a usar o mouse</h2>
+
+                    <p>
+                        O mouse ajuda você a escolher
+                        e movimentar elementos na tela.
+                    </p>
+
+                    <h3>Movimentos principais</h3>
+
+                    <figure class="figura-aula">
+                        <img src="img/mouse.svg" alt="Desenho de um mouse com o botão esquerdo, a rodinha e o botão direito identificados" width="600" height="260" loading="lazy">
+                        <figcaption>As partes do mouse e para que serve cada uma.</figcaption>
+                    </figure>
+
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            <strong>Mover:</strong>
+                            deslize o mouse sobre uma superfície
+                            para movimentar a seta na tela.
+                        </li>
+
+                        <li>
+                            <strong>Clique simples:</strong>
+                            pressione uma vez o botão esquerdo
+                            para selecionar uma opção.
+                        </li>
+
+                        <li>
+                            <strong>Clique duplo:</strong>
+                            pressione duas vezes rapidamente
+                            o botão esquerdo. Em muitos programas,
+                            isso abre arquivos ou pastas.
+                        </li>
+
+                        <li>
+                            <strong>Clique direito:</strong>
+                            pressione o botão direito para
+                            visualizar opções adicionais.
+                        </li>
+
+                        <li>
+                            <strong>Roda de rolagem:</strong>
+                            gire a rodinha do mouse para subir
+                            ou descer uma página.
+                        </li>
+                    </ul>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Vamos praticar?</h3>
+
+                        <ol>
+                            <li>
+                                Movimente o mouse e observe
+                                a seta na tela.
+                            </li>
+
+                            <li>
+                                Clique uma vez em uma área
+                                vazia da área de trabalho.
+                            </li>
+
+                            <li>
+                                Abra uma pasta com dois cliques,
+                                se estiver utilizando um computador
+                                com essa configuração.
+                            </li>
+
+                            <li>
+                                Nesta página, use a roda do mouse
+                                para subir e descer o conteúdo.
+                            </li>
+                        </ol>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 04
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 04</span>
+
+                    <h2>Conhecendo o teclado</h2>
+
+                    <p>
+                        O teclado é utilizado para escrever
+                        textos, números e comandos.
+                    </p>
+
+                    <h3>Teclas importantes</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            <strong>Enter:</strong>
+                            confirma algumas ações e pode
+                            iniciar uma nova linha.
+                        </li>
+
+                        <li>
+                            <strong>Espaço:</strong>
+                            cria um espaço entre as palavras.
+                        </li>
+
+                        <li>
+                            <strong>Backspace:</strong>
+                            apaga o caractere anterior
+                            à posição do cursor.
+                        </li>
+
+                        <li>
+                            <strong>Shift:</strong>
+                            ajuda a digitar letras maiúsculas
+                            e símbolos.
+                        </li>
+
+                        <li>
+                            <strong>Caps Lock:</strong>
+                            ativa ou desativa a digitação
+                            de letras maiúsculas.
+                        </li>
+
+                        <li>
+                            <strong>Setas:</strong>
+                            permitem movimentar o cursor
+                            em diversas situações.
+                        </li>
+                    </ul>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Exercício de digitação</h3>
+
+                        <p>
+                            Clique no campo abaixo e escreva
+                            seu primeiro nome ou uma palavra
+                            de sua escolha.
+                        </p>
+
+                        <label for="pratica-digitacao">
+                            <strong>Meu primeiro exercício:</strong>
+                        </label>
+
+                        <textarea
+                            id="pratica-digitacao"
+                            rows="4"
+                            placeholder="Digite aqui para praticar..."
+                        ></textarea>
+
+                        <p class="orientacao-digitacao">
+                            Experimente usar a barra de espaço,
+                            a tecla Enter e a tecla Backspace.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     AULA 05
+                ====================================== -->
+                <article class="aula">
+
+                    <span class="aula-numero">AULA 05</span>
+
+                    <h2>Primeiros passos na área de trabalho</h2>
+
+                    <p>
+                        Depois que o computador inicia,
+                        normalmente aparece uma tela inicial
+                        do sistema. No Windows, ela é chamada
+                        de <strong>área de trabalho</strong>.
+                    </p>
+
+                    <h3>O que você pode encontrar nela?</h3>
+
+                    <ul class="lista-aprendizado">
+                        <li>
+                            <strong>Ícones:</strong>
+                            pequenas imagens que representam
+                            programas, arquivos ou atalhos.
+                        </li>
+
+                        <li>
+                            <strong>Pastas:</strong>
+                            ajudam a organizar arquivos.
+                        </li>
+
+                        <li>
+                            <strong>Barra de tarefas:</strong>
+                            permite acessar programas e visualizar
+                            aplicativos abertos.
+                        </li>
+
+                        <li>
+                            <strong>Menu Iniciar:</strong>
+                            oferece acesso a aplicativos
+                            e configurações do computador.
+                        </li>
+                    </ul>
+
+                    <div class="atividade">
+
+                        <h3>✍️ Atividade prática</h3>
+
+                        <ol>
+                            <li>
+                                Observe os ícones que aparecem
+                                na área de trabalho.
+                            </li>
+
+                            <li>
+                                Identifique a barra de tarefas.
+                            </li>
+
+                            <li>
+                                Abra o menu Iniciar.
+                            </li>
+
+                            <li>
+                                Procure um aplicativo conhecido,
+                                como a Calculadora.
+                            </li>
+
+                            <li>
+                                Abra o aplicativo e faça
+                                uma conta simples.
+                            </li>
+                        </ol>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+                     QUESTIONÁRIO INTERATIVO
+                ====================================== -->
+                <section
+                    class="quiz"
+                    aria-labelledby="titulo-quiz"
+                >
+
+                    <h2 id="titulo-quiz">
+                        🧠 Vamos revisar o que aprendemos?
+                    </h2>
+
+                    <p>
+                        Responda às três perguntas abaixo.
+                        Não se preocupe se errar:
+                        você pode tentar novamente!
+                    </p>
+
+                    <form id="quiz-informatica">
+
+                        <fieldset>
+                            <legend>
+                                1. Qual equipamento utilizamos
+                                para digitar textos?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="a"
+                                >
+                                Monitor
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="b"
+                                >
+                                Teclado
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta1"
+                                    value="c"
+                                >
+                                Mouse
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                2. Para que serve o mouse?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="a"
+                                >
+                                Para movimentar a seta
+                                e selecionar opções na tela
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="b"
+                                >
+                                Para imprimir documentos
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta2"
+                                    value="c"
+                                >
+                                Para aumentar o volume
+                                das caixas de som
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>
+                                3. Qual é uma maneira adequada
+                                de desligar um computador
+                                com Windows?
+                            </legend>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="a"
+                                >
+                                Retirar o cabo da tomada
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="b"
+                                >
+                                Fechar apenas a janela aberta
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="pergunta3"
+                                    value="c"
+                                >
+                                Salvar os arquivos e utilizar
+                                a opção Desligar
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>4. Como se faz um clique duplo com o mouse?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="a">
+                                Pressionando duas vezes rapidamente o botão esquerdo
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="b">
+                                Pressionando uma vez o botão direito
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta4" value="c">
+                                Girando a rodinha do mouse
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>5. Para que serve a tecla Backspace?</legend>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="a">
+                                Para ligar o computador
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="b">
+                                Para escrever letras maiúsculas
+                            </label>
+
+                            <label>
+                                <input type="radio" name="pergunta5" value="c">
+                                Para apagar o caractere anterior ao cursor
+                            </label>
+                        </fieldset>
+
+                        <button
+                            type="submit"
+                            class="botao"
+                        >
+                            Conferir respostas
+                        </button>
+
+                        <button
+                            type="button"
+                            id="quiz-limpar"
+                            class="botao-card"
+                        >
+                            Limpar e responder de novo
+                        </button>
+
+                    </form>
+
+                    <div
+                        id="resultado-quiz"
+                        class="quiz-resultado"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+                </section>
+
+                <!-- =====================================
+                     PRÓXIMOS PASSOS
+                ====================================== -->
+                <div class="trilha-navegacao">
+
+                    <h2>Parabéns por chegar até aqui! 🎉</h2>
+
+                    <p>
+                        Cada pequeno aprendizado é uma conquista.
+                        Continue praticando no seu ritmo!
+                    </p>
+
+                    <a
+                        href="index.html"
+                        class="botao botao-secundario"
+                    >
+                        Voltar ao início
+                    </a>
+
+                    <a
+                        href="internet.html"
+                        class="botao"
+                    >
+                        Próxima trilha: Internet →
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="avaliacao" aria-labelledby="titulo-avaliacao">
+            <div class="container">
+                <h2 id="titulo-avaliacao">Sua opinião ajuda!</h2>
+                <p class="av-texto">Responda a uma pesquisa rápida (aproximadamente 5 a 8 minutos, sem nome e sem dados pessoais) e ajude a melhorar o projeto.</p>
+                <p class="av-botao">
+                    <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdXH-cDKJn4f_tKA3FfTSvhtnREY5Pu-tSUncniz98JDkH5ag/viewform" target="_blank" rel="noopener noreferrer">Avaliar o projeto (abre em nova aba)</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Formando Cidadãos Digitais |
+                Projeto de Extensão Universitária
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript compartilhado -->
+    <!-- JANELA DE LOGIN / CADASTRO -->
+    <dialog id="auth-modal" class="auth-modal" aria-labelledby="auth-titulo">
+        <form id="auth-form" novalidate>
+            <h2 id="auth-titulo">Entrar</h2>
+
+            <label id="lbl-nome" for="f-nome">Nome completo</label>
+            <input id="f-nome" type="text" autocomplete="name">
+
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" autocomplete="email" required>
+
+            <label for="f-senha">Senha (mínimo 6 caracteres)</label>
+            <input id="f-senha" type="password" minlength="6" autocomplete="current-password" required>
+
+            <p id="auth-erro" role="alert"></p>
+
+            <div class="auth-acoes">
+                <button type="submit" class="botao" id="auth-enviar">Entrar</button>
+                <button type="button" class="botao-card" id="auth-fechar">Cancelar</button>
+            </div>
+
+            <button type="button" id="auth-trocar" class="auth-link"></button>
+        </form>
+    </dialog>
+
+    <script src="js/script.js"></script>
+
+    <!-- Login, progresso e certificado -->
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+    <!-- JavaScript exclusivo da página -->
+    <script src="js/informatica.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+
+/* =========================================
+   FORMANDO CIDADÃOS DIGITAIS
+   RESPONSIVIDADE
+========================================= */
+
+/* NOTEBOOKS E TELAS INTERMEDIÁRIAS */
+
+@media (max-width: 1250px) {
+
+    .cabecalho .container {
+        gap: 16px;
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .logo {
+        font-size: calc(18px * var(--escala-fonte));
+    }
+
+    .menu {
+        gap: 16px;
+    }
+
+    .menu > a,
+    .dropdown-botao {
+        font-size: calc(14px * var(--escala-fonte));
+    }
+
+    .acessibilidade {
+        gap: 6px;
+        padding-left: 12px;
+        margin-left: 0;
+    }
+
+    .acessibilidade button {
+        min-width: 39px;
+        min-height: 39px;
+    }
+
+    .apresentacao-grid {
+        grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
+        min-height: 460px;
+    }
+
+    .apresentacao-texto {
+        padding-left: 6%;
+        padding-right: 20px;
+    }
+
+    .apresentacao h1,
+    .apresentacao h2 {
+        white-space: normal;
+    }
+
+    .apresentacao h1 {
+        font-size: calc(
+            clamp(30px, 3.4vw, 44px) * var(--escala-fonte)
+        );
+    }
+
+    .apresentacao h2 {
+        font-size: calc(
+            clamp(19px, 2vw, 25px) * var(--escala-fonte)
+        );
+    }
+
+    .apresentacao-imagem {
+        height: 460px;
+    }
+
+    .apresentacao-imagem img {
+        max-height: 460px;
+    }
+}
+
+/* TABLETS E TELAS MENORES */
+
+@media (max-width: 950px) {
+
+    .cabecalho {
+        padding: 14px 0;
+    }
+
+    .cabecalho .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: calc(18px * var(--escala-fonte));
+        white-space: normal;
+        max-width: 55%;
+    }
+
+    .botao-menu {
+        display: block;
+        order: 2;
+        margin-left: auto;
+    }
+
+    .acessibilidade {
+        order: 3;
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .menu {
+        display: none;
+        order: 4;
+        width: 100%;
+        margin-left: 0;
+        padding: 14px 0 5px;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+    }
+
+    .menu.aberto {
+        display: flex;
+    }
+
+    .menu > a,
+    .dropdown-botao {
+        width: 100%;
+        font-size: calc(16px * var(--escala-fonte));
+        padding: 12px;
+        text-align: left;
+        white-space: normal;
+    }
+
+    .dropdown-botao {
+        justify-content: space-between;
+    }
+
+    .dropdown-conteudo {
+        position: static;
+        min-width: 0;
+        width: 100%;
+        margin-top: 5px;
+        box-shadow: none;
+    }
+
+    .dropdown-conteudo a {
+        font-size: calc(16px * var(--escala-fonte));
+        padding: 12px;
+    }
+
+    .apresentacao {
+        padding: 30px 0;
+    }
+
+    .apresentacao-grid {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: auto;
+        gap: 20px;
+    }
+
+    .apresentacao-texto {
+        padding: 25px 6% 0;
+    }
+
+    .apresentacao h1 {
+        font-size: calc(
+            clamp(32px, 5vw, 44px) * var(--escala-fonte)
+        );
+    }
+
+    .apresentacao h2 {
+        font-size: calc(
+            clamp(20px, 3vw, 26px) * var(--escala-fonte)
+        );
+    }
+
+    .apresentacao p {
+        max-width: 700px;
+    }
+
+    .apresentacao-imagem {
+        height: auto;
+        overflow: visible;
+    }
+
+    .apresentacao-imagem img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+    }
+
+    .grade-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .conteudos {
+        padding: 65px 0;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .cabecalho .container {
+        width: 94%;
+        padding-left: 0;
+        padding-right: 0;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: calc(16px * var(--escala-fonte));
+        max-width: calc(100% - 65px);
+        overflow-wrap: anywhere;
+    }
+
+    .botao-menu {
+        font-size: 27px;
+    }
+
+    .acessibilidade {
+        order: 4;
+        width: 100%;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+
+    .acessibilidade button {
+        min-width: 42px;
+        min-height: 42px;
+    }
+
+    .menu {
+        order: 3;
+    }
+
+    .apresentacao {
+        padding: 20px 0 0;
+    }
+
+    .apresentacao-texto {
+        padding: 30px 6% 15px;
+    }
+
+    .apresentacao h1 {
+        font-size: calc(30px * var(--escala-fonte));
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .apresentacao h2 {
+        font-size: calc(21px * var(--escala-fonte));
+        line-height: 1.4;
+        margin-bottom: 18px;
+    }
+
+    .apresentacao p {
+        font-size: calc(17px * var(--escala-fonte));
+        margin-bottom: 25px;
+    }
+
+    .etiqueta-projeto {
+        font-size: calc(11px * var(--escala-fonte));
+        letter-spacing: 0.8px;
+    }
+
+    .botao {
+        font-size: calc(17px * var(--escala-fonte));
+        padding: 13px 24px;
+    }
+
+    .apresentacao-imagem {
+        margin-top: 15px;
+    }
+
+    .apresentacao-imagem::before {
+        right: 0;
+        width: 100%;
+    }
+
+    .conteudos {
+        padding: 55px 0;
+    }
+
+    .conteudos h2 {
+        font-size: calc(28px * var(--escala-fonte));
+        line-height: 1.3;
+    }
+
+    .subtitulo {
+        font-size: calc(17px * var(--escala-fonte));
+        margin-bottom: 30px;
+    }
+
+    .grade-cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card {
+        padding: 30px 22px;
+    }
+
+    .card h3 {
+        font-size: calc(22px * var(--escala-fonte));
+    }
+
+    .card p {
+        font-size: calc(17px * var(--escala-fonte));
+    }
+
+    .mensagem-final {
+        padding: 50px 20px;
+    }
+
+    .mensagem-final h2 {
+        font-size: calc(27px * var(--escala-fonte));
+    }
+
+    .mensagem-final p {
+        font-size: calc(17px * var(--escala-fonte));
+    }
+
+    .rodape {
+        font-size: calc(13px * var(--escala-fonte));
+        padding: 22px 15px;
+    }
+}
+
+/* CELULARES MUITO PEQUENOS */
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: calc(15px * var(--escala-fonte));
+    }
+
+    .apresentacao h1 {
+        font-size: calc(27px * var(--escala-fonte));
+    }
+
+    .apresentacao h2 {
+        font-size: calc(19px * var(--escala-fonte));
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

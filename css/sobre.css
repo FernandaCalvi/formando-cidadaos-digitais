@@ -1,0 +1,305 @@
+
+/* =========================================
+   SOBRE.CSS
+   Formando Cidadãos Digitais
+========================================= */
+
+/* =========================================
+   APRESENTAÇÃO
+========================================= */
+
+.sobre-apresentacao {
+    background: var(--azul-claro);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.sobre-apresentacao .container {
+    max-width: 950px;
+}
+
+.sobre-etiqueta {
+    display: inline-block;
+    color: var(--azul-principal);
+    font-size: calc(14px * var(--escala-fonte));
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.sobre-apresentacao h1 {
+    color: var(--titulo);
+    font-size: calc(
+        clamp(32px, 4vw, 48px) * var(--escala-fonte)
+    );
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.sobre-apresentacao p {
+    max-width: 780px;
+    margin: 0 auto;
+    font-size: calc(19px * var(--escala-fonte));
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.sobre-conteudo {
+    padding: 65px 0 85px;
+}
+
+.sobre-conteudo .container {
+    max-width: 1000px;
+}
+
+/* =========================================
+   BLOCOS DE CONTEÚDO
+========================================= */
+
+.sobre-bloco {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.sobre-bloco h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.sobre-bloco h3 {
+    color: var(--titulo);
+    font-size: calc(22px * var(--escala-fonte));
+    margin-bottom: 12px;
+}
+
+.sobre-bloco p {
+    margin-bottom: 17px;
+}
+
+.sobre-bloco p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   DESTAQUES
+========================================= */
+
+.sobre-destaque {
+    background: var(--azul-claro);
+    border-left: 5px solid #1769aa;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.sobre-destaque p {
+    margin: 0;
+}
+
+/* =========================================
+   OBJETIVOS DO PROJETO
+========================================= */
+
+.sobre-objetivos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.objetivo {
+    background: var(--azul-claro);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.objetivo-icone {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.objetivo h3 {
+    margin-bottom: 10px;
+}
+
+.objetivo p {
+    margin: 0;
+}
+
+/* =========================================
+   LISTAS
+========================================= */
+
+.sobre-lista {
+    padding-left: 28px;
+    margin: 15px 0;
+}
+
+.sobre-lista li {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   PÚBLICO-ALVO
+========================================= */
+
+.publico-destaque {
+    background: var(--verde-claro);
+    border-left: 5px solid #31936a;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.publico-destaque p {
+    margin: 0;
+}
+
+/* =========================================
+   TRILHAS DE APRENDIZAGEM
+========================================= */
+
+.sobre-trilhas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.sobre-trilha {
+    background: var(--azul-claro);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sobre-trilha:nth-child(2) {
+    background: var(--verde-claro);
+}
+
+.sobre-trilha:nth-child(3) {
+    background: var(--laranja-claro);
+}
+
+.sobre-trilha-icone {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.sobre-trilha h3 {
+    font-size: calc(21px * var(--escala-fonte));
+    line-height: 1.4;
+}
+
+.sobre-trilha p {
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.sobre-trilha a {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--azul-escuro);
+    color: #ffffff;
+    font-size: calc(16px * var(--escala-fonte));
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 11px 18px;
+}
+
+.sobre-trilha a:hover {
+    background: #1769aa;
+}
+
+/* Botões no modo escuro */
+
+body.tema-escuro .sobre-trilha a {
+    background: #a8d9ff;
+    color: #10283e;
+}
+
+/* =========================================
+   MENSAGEM FINAL
+========================================= */
+
+.sobre-final {
+    text-align: center;
+    padding: 45px 20px;
+    background: var(--azul-claro);
+    border-radius: 18px;
+    margin-top: 40px;
+}
+
+.sobre-final h2 {
+    color: var(--titulo);
+    font-size: calc(30px * var(--escala-fonte));
+    margin-bottom: 15px;
+}
+
+.sobre-final p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.sobre-final .botao {
+    margin: 6px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 850px) {
+
+    .sobre-trilhas {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .sobre-apresentacao {
+        padding: 45px 15px;
+    }
+
+    .sobre-conteudo {
+        padding: 40px 0 60px;
+    }
+
+    .sobre-bloco {
+        padding: 23px 18px;
+    }
+
+    .sobre-objetivos {
+        grid-template-columns: 1fr;
+    }
+
+    .objetivo,
+    .sobre-destaque,
+    .publico-destaque {
+        padding: 20px;
+    }
+
+    .sobre-final {
+        padding: 35px 18px;
+    }
+
+    .sobre-final .botao {
+        display: block;
+        margin: 12px 0;
+    }
+
+}

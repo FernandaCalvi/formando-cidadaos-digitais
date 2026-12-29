@@ -1,0 +1,444 @@
+
+/* =========================================
+   INFORMATICA.CSS
+   Formando Cidadãos Digitais
+========================================= */
+
+/* =========================================
+   APRESENTAÇÃO DA TRILHA
+========================================= */
+
+.trilha-apresentacao {
+    background: var(--azul-claro);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.trilha-apresentacao .container {
+    max-width: 950px;
+}
+
+.trilha-etiqueta {
+    display: inline-block;
+    color: var(--azul-principal);
+    font-size: calc(14px * var(--escala-fonte));
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.trilha-apresentacao h1 {
+    color: var(--titulo);
+    font-size: calc(clamp(32px, 4vw, 48px) * var(--escala-fonte));
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.trilha-apresentacao p {
+    max-width: 780px;
+    margin: 0 auto;
+    font-size: calc(19px * var(--escala-fonte));
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.trilha-conteudo {
+    padding: 65px 0 85px;
+}
+
+.trilha-conteudo .container {
+    max-width: 1000px;
+}
+
+.trilha-introducao {
+    margin-bottom: 40px;
+}
+
+.trilha-introducao h2,
+.aula h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.trilha-introducao p,
+.aula p {
+    margin-bottom: 17px;
+}
+
+/* =========================================
+   AULAS
+========================================= */
+
+.aula {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.aula-numero {
+    display: inline-block;
+    background: var(--azul-claro);
+    color: var(--azul-principal);
+    border-radius: 30px;
+    padding: 5px 15px;
+    font-size: calc(14px * var(--escala-fonte));
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.aula h3 {
+    color: var(--titulo);
+    font-size: calc(22px * var(--escala-fonte));
+    margin: 25px 0 12px;
+}
+
+/* =========================================
+   LISTAS
+========================================= */
+
+.lista-aprendizado {
+    padding-left: 28px;
+    margin: 15px 0 22px;
+}
+
+.lista-aprendizado li {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   PEÇAS DO COMPUTADOR
+========================================= */
+
+.pecas-computador {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.peca {
+    background: var(--azul-claro);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 23px;
+}
+
+.peca-icone {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.peca h3 {
+    margin: 0 0 10px;
+}
+
+.peca p {
+    margin: 0;
+}
+
+/* =========================================
+   DICAS E AVISOS
+========================================= */
+
+.dica {
+    background: var(--verde-claro);
+    border-left: 5px solid #31936a;
+    padding: 20px 23px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.dica strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.dica p {
+    margin: 0;
+}
+
+/* =========================================
+   ATIVIDADES PRÁTICAS
+========================================= */
+
+.atividade {
+    background: var(--azul-claro);
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.atividade h3 {
+    margin-top: 0;
+}
+
+.atividade ol {
+    padding-left: 25px;
+}
+
+.atividade li {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   EXERCÍCIO DE DIGITAÇÃO
+========================================= */
+
+#pratica-digitacao {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 15px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background: var(--superficie);
+    color: var(--texto);
+    font: inherit;
+    resize: vertical;
+}
+
+.orientacao-digitacao {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   QUESTIONÁRIO INTERATIVO
+========================================= */
+
+.quiz {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 35px;
+    margin-top: 35px;
+}
+
+.quiz h2 {
+    color: var(--titulo);
+    font-size: calc(29px * var(--escala-fonte));
+    margin-bottom: 15px;
+}
+
+.quiz fieldset {
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 20px;
+    min-width: 0;
+}
+
+.quiz legend {
+    color: var(--titulo);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.quiz label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.quiz input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #1769aa;
+    transform: scale(1.2);
+}
+
+.quiz button {
+    margin-top: 25px;
+    cursor: pointer;
+    border: 0;
+}
+
+.quiz-resultado {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 10px;
+    background: var(--azul-claro);
+    color: var(--texto);
+}
+
+.quiz-resultado:empty {
+    display: none;
+}
+
+/* =========================================
+   NAVEGAÇÃO ENTRE TRILHAS
+========================================= */
+
+.trilha-navegacao {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.trilha-navegacao p {
+    margin-bottom: 20px;
+}
+
+.trilha-navegacao .botao {
+    margin: 8px;
+}
+
+.botao-secundario {
+    background: var(--azul-escuro);
+}
+
+body.tema-escuro .botao-secundario {
+    background: #a8d9ff;
+    color: #10283e;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .trilha-apresentacao {
+        padding: 45px 15px;
+    }
+
+    .trilha-conteudo {
+        padding: 40px 0 60px;
+    }
+
+    .aula,
+    .quiz {
+        padding: 23px 18px;
+    }
+
+    .pecas-computador {
+        grid-template-columns: 1fr;
+    }
+
+    .atividade {
+        padding: 20px;
+    }
+
+    .trilha-navegacao .botao {
+        display: block;
+        margin: 12px 0;
+    }
+}
+    .quiz fieldset.quiz-errada {
+    border-color: #d32f2f;
+    background-color: rgba(211, 47, 47, 0.08);
+}
+ 
+.quiz fieldset.quiz-errada legend {
+    color: #c62828;
+}
+ 
+.quiz label.opcao-errada {
+    color: #c62828;
+    font-weight: bold;
+    text-decoration: underline wavy #c62828;
+    text-underline-offset: 4px;
+}
+ 
+/* Questão certa: verde */
+.quiz fieldset.quiz-correta {
+    border-color: #2e7d32;
+    background-color: rgba(46, 125, 50, 0.08);
+}
+ 
+.quiz label.opcao-correta {
+    color: #2e7d32;
+    font-weight: bold;
+}
+ 
+/* Caixa de explicação dentro de cada questão */
+.quiz-feedback {
+    margin-top: 15px;
+    padding: 14px 16px;
+    border-left: 5px solid;
+    border-radius: 8px;
+}
+ 
+.quiz-feedback p {
+    margin: 6px 0 0;
+}
+ 
+.quiz-feedback-errada {
+    border-left-color: #d32f2f;
+    background-color: rgba(211, 47, 47, 0.12);
+}
+ 
+.quiz-feedback-errada strong {
+    color: #c62828;
+}
+ 
+.quiz-feedback-correta {
+    border-left-color: #2e7d32;
+    background-color: rgba(46, 125, 50, 0.12);
+}
+ 
+.quiz-feedback-correta strong {
+    color: #2e7d32;
+}
+ 
+/* Resumo final (sobrescreve o fundo padrão de .quiz-resultado) */
+.quiz-resultado-erro {
+    border: 2px solid #d32f2f;
+    background: rgba(211, 47, 47, 0.1);
+    font-weight: bold;
+}
+ 
+.quiz-resultado-sucesso {
+    border: 2px solid #2e7d32;
+    background: rgba(46, 125, 50, 0.1);
+    font-weight: bold;
+}
+ 
+.quiz-resultado-aviso {
+    border: 2px solid #ed6c02;
+    background: rgba(237, 108, 2, 0.1);
+    font-weight: bold;
+}
+ 
+/* ---------- Tema escuro: tons mais claros para manter contraste ---------- */
+body.tema-escuro .quiz fieldset.quiz-errada {
+    border-color: #ff8a80;
+}
+ 
+body.tema-escuro .quiz fieldset.quiz-errada legend,
+body.tema-escuro .quiz label.opcao-errada,
+body.tema-escuro .quiz-feedback-errada strong {
+    color: #ff8a80;
+}
+ 
+body.tema-escuro .quiz label.opcao-errada {
+    text-decoration-color: #ff8a80;
+}
+ 
+body.tema-escuro .quiz-feedback-errada,
+body.tema-escuro .quiz-resultado-erro {
+    border-color: #ff8a80;
+}
+ 
+body.tema-escuro .quiz fieldset.quiz-correta {
+    border-color: #81c784;
+}
+ 
+body.tema-escuro .quiz label.opcao-correta,
+body.tema-escuro .quiz-feedback-correta strong {
+    color: #81c784;
+}
+ 
+body.tema-escuro .quiz-feedback-correta,
+body.tema-escuro .quiz-resultado-sucesso {
+    border-color: #81c784;
+}
+ 
+.quiz fieldset.quiz-errada label.opcao-correta::after {
+    content: " ✔ (resposta certa)";
+}

@@ -1,0 +1,19 @@
+# Documentos acadêmicos privados
+/docs/referencias-academicas/
+
+# Instruções, documentação e evidências internas
+AGENTS.md
+/docs/
+**/referencias-academicas/
+**/05-Evidencias-e-Resultados/
+**/evidencias/
+*.docx
+*.pdf
+~$*
+
+# Configurações locais e segredos
+.env
+.env.*
+*.local
+*.pem
+*.key

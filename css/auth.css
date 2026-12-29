@@ -1,0 +1,110 @@
+/* auth.css - botões de conta, menu do aluno e janela de login/cadastro */
+.auth-area { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+
+.auth-btn {
+    padding: .35rem .8rem;
+    font-size: calc(.9rem * var(--escala-fonte));
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid #1a4d8f;
+    background: #1a4d8f;
+    color: #fff;
+    font-family: inherit;
+}
+
+/* Menu do aluno logado */
+.auth-usuario { position: relative; }
+.auth-usuario-btn {
+    padding: .35rem .8rem;
+    font-family: inherit;
+    font-size: calc(.95rem * var(--escala-fonte));
+    font-weight: 600;
+    color: #fff;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .55);
+    border-radius: 6px;
+    cursor: pointer;
+}
+.auth-usuario-lista {
+    position: absolute;
+    right: 0;
+    top: calc(100% + .4rem);
+    min-width: 210px;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    padding: .5rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
+    z-index: 50;
+}
+.auth-usuario-lista[hidden] { display: none; }
+.auth-usuario-lista a,
+.auth-usuario-lista button,
+.auth-usuario-info {
+    display: block;
+    margin: 0;
+    padding: .6rem .8rem;
+    font-family: inherit;
+    font-size: calc(.95rem * var(--escala-fonte));
+    text-align: left;
+    border: none;
+    background: none;
+    border-radius: 6px;
+}
+.menu .auth-usuario-lista a { color: #1a4d8f !important; font-weight: 600; text-decoration: none; }
+.auth-usuario-lista a:hover,
+.auth-usuario-lista button:hover { background: #e8f0fa; }
+.auth-usuario-sair { color: #9b1c1c; font-weight: 600; cursor: pointer; }
+.auth-usuario-info { color: #4a5a6a; }
+
+/* No celular, a caixinha abre dentro do menu ☰ */
+@media (max-width: 768px) {
+    .auth-usuario-lista {
+        position: static;
+        min-width: 0;
+        margin-top: .4rem;
+        box-shadow: none;
+    }
+}
+
+.auth-btn:focus-visible,
+.auth-usuario-btn:focus-visible,
+.auth-modal input:focus-visible,
+.auth-link:focus-visible { outline: 3px solid #f5a623; outline-offset: 2px; }
+
+/* Janela de login / cadastro */
+.auth-modal {
+    border: none;
+    border-radius: 12px;
+    padding: 1.5rem;
+    width: min(92vw, 420px);
+    background: var(--superficie);
+    color: var(--texto);
+}
+.auth-modal::backdrop { background: rgba(0, 0, 0, .55); }
+.auth-modal label { display: block; margin-top: 1rem; font-weight: 600; }
+.auth-modal input {
+    width: 100%;
+    padding: .7rem;
+    margin-top: .3rem;
+    font-size: calc(1rem * var(--escala-fonte));
+    border: 2px solid #888;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+.auth-modal [hidden] { display: none; }
+
+#auth-erro { color: #c00; min-height: 1.4em; margin: .8rem 0 0; font-weight: 600; }
+.auth-acoes { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; align-items: center; }
+.auth-link {
+    background: none; border: none; color: inherit;
+    text-decoration: underline; cursor: pointer; margin-top: 1rem; font: inherit;
+}
+
+.selo-concluida { color: #1b7a2f; font-weight: 700; margin-top: .75rem; }
+.auth-aviso { margin-top: .75rem; line-height: 1.4; }
+.auth-modal input { color: var(--texto); background: var(--fundo); }
+body.tema-escuro #auth-erro { color: #ffaba5; }
+body.tema-escuro .selo-concluida { color: #a5efb2; }
